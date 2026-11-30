@@ -19,7 +19,7 @@ int main(int argc, char *argv[])
 
   // Open a file in write mode
   std::ofstream outFile("NewProcessorOut.txt");
-
+  outFile << std::setprecision(8);
   TFile *Output = TFile::Open("FriendlyMCMC_drawCorr.root", "READ");
   if (!Output || Output->IsZombie()) {
     MACH3LOG_CRITICAL("Couldn't find umbrella file, please run via CIValidations/MaCh3CLI ----CLIValidations");
