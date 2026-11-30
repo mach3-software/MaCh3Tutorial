@@ -19,7 +19,6 @@ int main(int argc, char *argv[])
 
   // Open a file in write mode
   std::ofstream outFile("NewProcessorOut.txt");
-  outFile << std::setprecision(8);
   TFile *Output = TFile::Open("FriendlyMCMC_drawCorr.root", "READ");
   if (!Output || Output->IsZombie()) {
     MACH3LOG_CRITICAL("Couldn't find umbrella file, please run via CIValidations/MaCh3CLI ----CLIValidations");
@@ -43,7 +42,8 @@ int main(int argc, char *argv[])
     outFile << "Integral: " << hist->Integral() << "\n";
     for (int bin = 0; bin <= hist->GetNbinsX() + 1; ++bin) {
       outFile << "Bin " << bin << " LowEdge " << hist->GetXaxis()->GetBinLowEdge(bin)
-      << " Content " << hist->GetBinContent(bin) << " Error " << hist->GetBinError(bin) << "\n";
+      << " Content " << std::fixed << std::setprecision(6) << hist->GetBinContent(bin)
+      << " Error " << std::fixed << std::setprecision(6) << hist->GetBinError(bin) << "\n";
     }
     delete obj;
   }
@@ -55,7 +55,7 @@ int main(int argc, char *argv[])
     Output->GetObject(VectorName, vec);
     outFile << "Vector size: " << vec->GetNrows() << "\n";
     for (int i = 0; i < vec->GetNrows(); ++i) {
-      outFile << i << " " << (*vec)[i] << "\n";
+      outFile << i << " " << std::fixed << std::setprecision(6) << (*vec)[i] << "\n";
     }
   }
 
@@ -64,7 +64,7 @@ int main(int argc, char *argv[])
   outFile << "Matrix dimensions: " << Covariance->GetNrows() << " x " << Covariance->GetNcols() << "\n";
   for (int row = 0; row < Covariance->GetNrows(); ++row) {
     for (int col = 0; col < Covariance->GetNcols(); ++col) {
-      outFile << row << " " << col << " " << (*Covariance)(row, col) << "\n";
+      outFile << row << " " << col << " " << std::fixed << std::setprecision(6) << (*Covariance)(row, col) << "\n";
     }
   }
 
