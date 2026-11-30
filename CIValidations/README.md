@@ -53,7 +53,7 @@
 ## SplineMaker
 * Generates binned splines and ensure they are same as stored
 ## MultiCanonicalValidations
-* Check if weights produced from multicnaoncial fit and later solver are not changing
+* Check if weights produced from multicanonical fit and later solver are not changing
 
 ## SamplePDFValidations
 * Dump and compare event weights
@@ -61,6 +61,9 @@
 * Compare LLH using different test statistics
 * Test shared Oscillator
 * Test Sample PDF without Splines and Oscillator
+
+## MCMCProcessorValidations
+* Checks posteriors and errors
 
 ## UnitTests
 
