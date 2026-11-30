@@ -64,6 +64,11 @@ int main(int argc, char *argv[])
   outFile << "Matrix dimensions: " << Covariance->GetNrows() << " x " << Covariance->GetNcols() << "\n";
   for (int row = 0; row < Covariance->GetNrows(); ++row) {
     for (int col = 0; col < Covariance->GetNcols(); ++col) {
+      // Just avoid -0 and +0 issue...
+      double cov = (*Covariance)(row, col);
+      if (std::abs(cov) < 1E-12) {
+        cov = 0.0;
+      }
       outFile << row << " " << col << " " << std::fixed << std::setprecision(6) << (*Covariance)(row, col) << "\n";
     }
   }
