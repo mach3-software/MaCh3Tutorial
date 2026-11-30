@@ -608,7 +608,7 @@ This approach may give a performance boost, but is especially nice if you are sh
 ### Changing Oscillation Engine
 MaCh3 has access to many oscillation engines via the `NuOscillator` framework. You can check the features of this using:
 ```bash
-mach3-config --features
+mach3 config --features
 MULTITHREAD MR2T2  PSO  Minuit2 Prob3ppLinear NuFast
 ```
 Thus, you can easily access information about MaCh3 features, most importantly the fitter engines (`MR2T2`, `PSO`, `Minuit2`) and neutrino oscillation engines (`Prob3ppLinear`, `NuFast`).

@@ -1,0 +1,1711 @@
+
+Histogram: Norm_Param_0
+Integral: 8058.67
+Bin 0 LowEdge 0.962437 Content 0 Error 0
+Bin 1 LowEdge 0.963152 Content 27 Error 5.19615
+Bin 2 LowEdge 0.963867 Content 27 Error 5.19615
+Bin 3 LowEdge 0.964582 Content 33.5 Error 5.78792
+Bin 4 LowEdge 0.965297 Content 49.8333 Error 7.05927
+Bin 5 LowEdge 0.966011 Content 62.1667 Error 7.88458
+Bin 6 LowEdge 0.966726 Content 61.3333 Error 7.83156
+Bin 7 LowEdge 0.967441 Content 55.5 Error 7.44983
+Bin 8 LowEdge 0.968156 Content 53 Error 7.28011
+Bin 9 LowEdge 0.96887 Content 53 Error 7.28011
+Bin 10 LowEdge 0.969585 Content 53 Error 7.28011
+Bin 11 LowEdge 0.9703 Content 53 Error 7.28011
+Bin 12 LowEdge 0.971015 Content 54.75 Error 7.39932
+Bin 13 LowEdge 0.971729 Content 62.5 Error 7.90569
+Bin 14 LowEdge 0.972444 Content 73.875 Error 8.59506
+Bin 15 LowEdge 0.973159 Content 80.875 Error 8.99305
+Bin 16 LowEdge 0.973874 Content 92 Error 9.59166
+Bin 17 LowEdge 0.974588 Content 116.5 Error 10.7935
+Bin 18 LowEdge 0.975303 Content 137.5 Error 11.726
+Bin 19 LowEdge 0.976018 Content 144.25 Error 12.0104
+Bin 20 LowEdge 0.976733 Content 144.938 Error 12.039
+Bin 21 LowEdge 0.977448 Content 147.906 Error 12.1617
+Bin 22 LowEdge 0.978162 Content 154.385 Error 12.4252
+Bin 23 LowEdge 0.978877 Content 158.302 Error 12.5818
+Bin 24 LowEdge 0.979592 Content 168.51 Error 12.9812
+Bin 25 LowEdge 0.980307 Content 190.875 Error 13.8158
+Bin 26 LowEdge 0.981021 Content 207.25 Error 14.3962
+Bin 27 LowEdge 0.981736 Content 213.615 Error 14.6156
+Bin 28 LowEdge 0.982451 Content 218.844 Error 14.7934
+Bin 29 LowEdge 0.983166 Content 210.583 Error 14.5115
+Bin 30 LowEdge 0.98388 Content 186.667 Error 13.6626
+Bin 31 LowEdge 0.984595 Content 178 Error 13.3417
+Bin 32 LowEdge 0.98531 Content 204.167 Error 14.2887
+Bin 33 LowEdge 0.986025 Content 241.208 Error 15.5309
+Bin 34 LowEdge 0.98674 Content 253.094 Error 15.9089
+Bin 35 LowEdge 0.987454 Content 244.755 Error 15.6447
+Bin 36 LowEdge 0.988169 Content 238.318 Error 15.4375
+Bin 37 LowEdge 0.988884 Content 236.651 Error 15.3835
+Bin 38 LowEdge 0.989599 Content 229.297 Error 15.1426
+Bin 39 LowEdge 0.990313 Content 215.302 Error 14.6732
+Bin 40 LowEdge 0.991028 Content 206.385 Error 14.3661
+Bin 41 LowEdge 0.991743 Content 199.281 Error 14.1167
+Bin 42 LowEdge 0.992458 Content 184.438 Error 13.5808
+Bin 43 LowEdge 0.993172 Content 167.812 Error 12.9542
+Bin 44 LowEdge 0.993887 Content 161 Error 12.6886
+Bin 45 LowEdge 0.994602 Content 161 Error 12.6886
+Bin 46 LowEdge 0.995317 Content 162.167 Error 12.7345
+Bin 47 LowEdge 0.996031 Content 168.083 Error 12.9647
+Bin 48 LowEdge 0.996746 Content 176.083 Error 13.2696
+Bin 49 LowEdge 0.997461 Content 178 Error 13.3417
+Bin 50 LowEdge 0.998176 Content 169.167 Error 13.0064
+Bin 51 LowEdge 0.998891 Content 142.125 Error 11.9216
+Bin 52 LowEdge 0.999605 Content 105.792 Error 10.2855
+Bin 53 LowEdge 1.00032 Content 77 Error 8.77496
+Bin 54 LowEdge 1.00103 Content 56.25 Error 7.5
+Bin 55 LowEdge 1.00175 Content 47 Error 6.85565
+Bin 56 LowEdge 1.00246 Content 46.5 Error 6.81909
+Bin 57 LowEdge 1.00318 Content 46.375 Error 6.80992
+Bin 58 LowEdge 1.00389 Content 46.125 Error 6.79154
+Bin 59 LowEdge 1.00461 Content 44.25 Error 6.65207
+Bin 60 LowEdge 1.00532 Content 40.5 Error 6.36396
+Bin 61 LowEdge 1.00604 Content 36.875 Error 6.07248
+Bin 62 LowEdge 1.00675 Content 33.375 Error 5.77711
+Bin 63 LowEdge 1.00747 Content 28.75 Error 5.3619
+Bin 64 LowEdge 1.00818 Content 20.5625 Error 4.53459
+Bin 65 LowEdge 1.0089 Content 11.0208 Error 3.31976
+Bin 66 LowEdge 1.00961 Content 5.60417 Error 2.36731
+Bin 67 LowEdge 1.01033 Content 3.02083 Error 1.73805
+Bin 68 LowEdge 1.01104 Content 0.875 Error 0.935414
+Bin 69 LowEdge 1.01176 Content 0 Error 0
+Bin 70 LowEdge 1.01247 Content 0 Error 0
+Bin 71 LowEdge 1.01319 Content 0 Error 0
+
+Histogram: Norm_Param_1
+Integral: 7914.58
+Bin 0 LowEdge 0.903049 Content 0 Error 0
+Bin 1 LowEdge 0.905549 Content 21 Error 4.58258
+Bin 2 LowEdge 0.908049 Content 21 Error 4.58258
+Bin 3 LowEdge 0.910549 Content 21 Error 4.58258
+Bin 4 LowEdge 0.913049 Content 24.25 Error 4.92443
+Bin 5 LowEdge 0.915548 Content 31.75 Error 5.63471
+Bin 6 LowEdge 0.918048 Content 47.5 Error 6.89202
+Bin 7 LowEdge 0.920548 Content 70.3438 Error 8.38712
+Bin 8 LowEdge 0.923048 Content 84.2812 Error 9.18048
+Bin 9 LowEdge 0.925547 Content 89.625 Error 9.46705
+Bin 10 LowEdge 0.928047 Content 104.875 Error 10.2408
+Bin 11 LowEdge 0.930547 Content 133.5 Error 11.5542
+Bin 12 LowEdge 0.933047 Content 152 Error 12.3288
+Bin 13 LowEdge 0.935546 Content 141.5 Error 11.8954
+Bin 14 LowEdge 0.938046 Content 106.5 Error 10.3199
+Bin 15 LowEdge 0.940546 Content 68 Error 8.24621
+Bin 16 LowEdge 0.943046 Content 48.5 Error 6.96419
+Bin 17 LowEdge 0.945546 Content 55.7812 Error 7.46868
+Bin 18 LowEdge 0.948045 Content 78.5 Error 8.86002
+Bin 19 LowEdge 0.950545 Content 101.365 Error 10.068
+Bin 20 LowEdge 0.953045 Content 117.698 Error 10.8489
+Bin 21 LowEdge 0.955545 Content 120.74 Error 10.9882
+Bin 22 LowEdge 0.958044 Content 114.875 Error 10.718
+Bin 23 LowEdge 0.960544 Content 114 Error 10.6771
+Bin 24 LowEdge 0.963044 Content 135 Error 11.619
+Bin 25 LowEdge 0.965544 Content 170.75 Error 13.0671
+Bin 26 LowEdge 0.968044 Content 207.594 Error 14.4081
+Bin 27 LowEdge 0.970543 Content 253.281 Error 15.9148
+Bin 28 LowEdge 0.973043 Content 290.5 Error 17.0441
+Bin 29 LowEdge 0.975543 Content 304 Error 17.4356
+Bin 30 LowEdge 0.978043 Content 294 Error 17.1464
+Bin 31 LowEdge 0.980542 Content 268.745 Error 16.3934
+Bin 32 LowEdge 0.983042 Content 253.849 Error 15.9326
+Bin 33 LowEdge 0.985542 Content 252.557 Error 15.8921
+Bin 34 LowEdge 0.988042 Content 253.016 Error 15.9065
+Bin 35 LowEdge 0.990541 Content 253 Error 15.906
+Bin 36 LowEdge 0.993041 Content 253 Error 15.906
+Bin 37 LowEdge 0.995541 Content 257.844 Error 16.0575
+Bin 38 LowEdge 0.998041 Content 267.531 Error 16.3564
+Bin 39 LowEdge 1.00054 Content 258.625 Error 16.0818
+Bin 40 LowEdge 1.00304 Content 224.5 Error 14.9833
+Bin 41 LowEdge 1.00554 Content 198 Error 14.0712
+Bin 42 LowEdge 1.00804 Content 202.875 Error 14.2434
+Bin 43 LowEdge 1.01054 Content 224.719 Error 14.9906
+Bin 44 LowEdge 1.01304 Content 230.812 Error 15.1925
+Bin 45 LowEdge 1.01554 Content 213.719 Error 14.6191
+Bin 46 LowEdge 1.01804 Content 165.156 Error 12.8513
+Bin 47 LowEdge 1.02054 Content 97.2188 Error 9.85996
+Bin 48 LowEdge 1.02304 Content 55.4375 Error 7.44564
+Bin 49 LowEdge 1.02554 Content 38.0625 Error 6.16948
+Bin 50 LowEdge 1.02804 Content 36.5625 Error 6.04669
+Bin 51 LowEdge 1.03054 Content 48.1875 Error 6.94172
+Bin 52 LowEdge 1.03304 Content 57.9479 Error 7.61235
+Bin 53 LowEdge 1.03554 Content 67.2552 Error 8.20093
+Bin 54 LowEdge 1.03804 Content 72.901 Error 8.53821
+Bin 55 LowEdge 1.04054 Content 68.401 Error 8.27049
+Bin 56 LowEdge 1.04304 Content 48.6302 Error 6.97354
+Bin 57 LowEdge 1.04554 Content 19.5729 Error 4.42413
+Bin 58 LowEdge 1.04804 Content 2.75 Error 1.65831
+Bin 59 LowEdge 1.05054 Content 0 Error 0
+Bin 60 LowEdge 1.05304 Content 0 Error 0
+Bin 61 LowEdge 1.05554 Content 0 Error 0
+Bin 62 LowEdge 1.05804 Content 0 Error 0
+Bin 63 LowEdge 1.06054 Content 0 Error 0
+Bin 64 LowEdge 1.06303 Content 0 Error 0
+Bin 65 LowEdge 1.06553 Content 0 Error 0
+Bin 66 LowEdge 1.06803 Content 0 Error 0
+Bin 67 LowEdge 1.07053 Content 0 Error 0
+Bin 68 LowEdge 1.07303 Content 0 Error 0
+Bin 69 LowEdge 1.07553 Content 0 Error 0
+Bin 70 LowEdge 1.07803 Content 0 Error 0
+Bin 71 LowEdge 1.08053 Content 0 Error 0
+
+Histogram: Norm_Param_2
+Integral: 7844
+Bin 0 LowEdge 0.777734 Content 0 Error 0
+Bin 1 LowEdge 0.78219 Content 21 Error 4.58258
+Bin 2 LowEdge 0.786646 Content 9.39583 Error 3.06526
+Bin 3 LowEdge 0.791102 Content 4.02083 Error 2.0052
+Bin 4 LowEdge 0.795557 Content 8.60417 Error 2.93329
+Bin 5 LowEdge 0.800013 Content 17.7292 Error 4.2106
+Bin 6 LowEdge 0.804469 Content 30.25 Error 5.5
+Bin 7 LowEdge 0.808924 Content 60 Error 7.74597
+Bin 8 LowEdge 0.81338 Content 99.75 Error 9.98749
+Bin 9 LowEdge 0.817836 Content 147.938 Error 12.163
+Bin 10 LowEdge 0.822292 Content 206.562 Error 14.3723
+Bin 11 LowEdge 0.826747 Content 248.75 Error 15.7718
+Bin 12 LowEdge 0.831203 Content 290.859 Error 17.0546
+Bin 13 LowEdge 0.835659 Content 344.776 Error 18.5681
+Bin 14 LowEdge 0.840114 Content 374.568 Error 19.3538
+Bin 15 LowEdge 0.84457 Content 362.714 Error 19.045
+Bin 16 LowEdge 0.849026 Content 327.163 Error 18.0877
+Bin 17 LowEdge 0.853482 Content 300.233 Error 17.3272
+Bin 18 LowEdge 0.857937 Content 292.705 Error 17.1086
+Bin 19 LowEdge 0.862393 Content 302.698 Error 17.3982
+Bin 20 LowEdge 0.866849 Content 322.052 Error 17.9458
+Bin 21 LowEdge 0.871304 Content 329.094 Error 18.1409
+Bin 22 LowEdge 0.87576 Content 313 Error 17.6918
+Bin 23 LowEdge 0.880216 Content 279.667 Error 16.7232
+Bin 24 LowEdge 0.884672 Content 244.667 Error 15.6418
+Bin 25 LowEdge 0.889127 Content 212.938 Error 14.5924
+Bin 26 LowEdge 0.893583 Content 172.729 Error 13.1426
+Bin 27 LowEdge 0.898039 Content 134.562 Error 11.6001
+Bin 28 LowEdge 0.902494 Content 115.688 Error 10.7558
+Bin 29 LowEdge 0.90695 Content 109 Error 10.4403
+Bin 30 LowEdge 0.911406 Content 106.5 Error 10.3199
+Bin 31 LowEdge 0.915862 Content 106.688 Error 10.329
+Bin 32 LowEdge 0.920317 Content 107.562 Error 10.3712
+Bin 33 LowEdge 0.924773 Content 108 Error 10.3923
+Bin 34 LowEdge 0.929229 Content 101 Error 10.0499
+Bin 35 LowEdge 0.933684 Content 87 Error 9.32738
+Bin 36 LowEdge 0.93814 Content 79.25 Error 8.90225
+Bin 37 LowEdge 0.942596 Content 77.75 Error 8.8176
+Bin 38 LowEdge 0.947052 Content 76.25 Error 8.73212
+Bin 39 LowEdge 0.951507 Content 74.75 Error 8.64581
+Bin 40 LowEdge 0.955963 Content 74 Error 8.60233
+Bin 41 LowEdge 0.960419 Content 74 Error 8.60233
+Bin 42 LowEdge 0.964874 Content 74 Error 8.60233
+Bin 43 LowEdge 0.96933 Content 70.5 Error 8.39643
+Bin 44 LowEdge 0.973786 Content 63.5 Error 7.96869
+Bin 45 LowEdge 0.978242 Content 59.75 Error 7.72981
+Bin 46 LowEdge 0.982697 Content 59.25 Error 7.6974
+Bin 47 LowEdge 0.987153 Content 59 Error 7.68115
+Bin 48 LowEdge 0.991609 Content 59 Error 7.68115
+Bin 49 LowEdge 0.996065 Content 72.2083 Error 8.49755
+Bin 50 LowEdge 1.00052 Content 106.188 Error 10.3047
+Bin 51 LowEdge 1.00498 Content 134.556 Error 11.5998
+Bin 52 LowEdge 1.00943 Content 134.694 Error 11.6058
+Bin 53 LowEdge 1.01389 Content 102.306 Error 10.1146
+Bin 54 LowEdge 1.01834 Content 53.5312 Error 7.31651
+Bin 55 LowEdge 1.0228 Content 23.1562 Error 4.81209
+Bin 56 LowEdge 1.02725 Content 12.4062 Error 3.52225
+Bin 57 LowEdge 1.03171 Content 4.09375 Error 2.0233
+Bin 58 LowEdge 1.03617 Content 0 Error 0
+Bin 59 LowEdge 1.04062 Content 0 Error 0
+Bin 60 LowEdge 1.04508 Content 0 Error 0
+Bin 61 LowEdge 1.04953 Content 0 Error 0
+Bin 62 LowEdge 1.05399 Content 0 Error 0
+Bin 63 LowEdge 1.05844 Content 0 Error 0
+Bin 64 LowEdge 1.0629 Content 0 Error 0
+Bin 65 LowEdge 1.06736 Content 0 Error 0
+Bin 66 LowEdge 1.07181 Content 0 Error 0
+Bin 67 LowEdge 1.07627 Content 0 Error 0
+Bin 68 LowEdge 1.08072 Content 0 Error 0
+Bin 69 LowEdge 1.08518 Content 0 Error 0
+Bin 70 LowEdge 1.08963 Content 0 Error 0
+Bin 71 LowEdge 1.09409 Content 0 Error 0
+
+Histogram: BinnedSplineParam1
+Integral: 7984.83
+Bin 0 LowEdge 0.819518 Content 0 Error 0
+Bin 1 LowEdge 0.823184 Content 3 Error 1.73205
+Bin 2 LowEdge 0.826851 Content 3 Error 1.73205
+Bin 3 LowEdge 0.830517 Content 3.3125 Error 1.82003
+Bin 4 LowEdge 0.834183 Content 3.9375 Error 1.98431
+Bin 5 LowEdge 0.837849 Content 5 Error 2.23607
+Bin 6 LowEdge 0.841515 Content 6.75 Error 2.59808
+Bin 7 LowEdge 0.845181 Content 8.75 Error 2.95804
+Bin 8 LowEdge 0.848847 Content 15.25 Error 3.90512
+Bin 9 LowEdge 0.852513 Content 26.875 Error 5.18411
+Bin 10 LowEdge 0.856179 Content 37.1771 Error 6.0973
+Bin 11 LowEdge 0.859845 Content 44.8854 Error 6.69966
+Bin 12 LowEdge 0.863511 Content 50.3021 Error 7.0924
+Bin 13 LowEdge 0.867177 Content 53.3438 Error 7.30368
+Bin 14 LowEdge 0.870844 Content 58.75 Error 7.66485
+Bin 15 LowEdge 0.87451 Content 67.25 Error 8.20061
+Bin 16 LowEdge 0.878176 Content 72 Error 8.48528
+Bin 17 LowEdge 0.881842 Content 73.75 Error 8.58778
+Bin 18 LowEdge 0.885508 Content 79.25 Error 8.90225
+Bin 19 LowEdge 0.889174 Content 90.625 Error 9.51972
+Bin 20 LowEdge 0.89284 Content 104.625 Error 10.2286
+Bin 21 LowEdge 0.896506 Content 117.25 Error 10.8282
+Bin 22 LowEdge 0.900172 Content 126.5 Error 11.2472
+Bin 23 LowEdge 0.903838 Content 131 Error 11.4455
+Bin 24 LowEdge 0.907504 Content 134.188 Error 11.5839
+Bin 25 LowEdge 0.91117 Content 139.062 Error 11.7925
+Bin 26 LowEdge 0.914836 Content 144 Error 12
+Bin 27 LowEdge 0.918503 Content 158.562 Error 12.5922
+Bin 28 LowEdge 0.922169 Content 190.438 Error 13.7999
+Bin 29 LowEdge 0.925835 Content 221 Error 14.8661
+Bin 30 LowEdge 0.929501 Content 235.5 Error 15.346
+Bin 31 LowEdge 0.933167 Content 240.5 Error 15.5081
+Bin 32 LowEdge 0.936833 Content 254.688 Error 15.9589
+Bin 33 LowEdge 0.940499 Content 286.729 Error 16.9331
+Bin 34 LowEdge 0.944165 Content 312.083 Error 17.6659
+Bin 35 LowEdge 0.947831 Content 309.417 Error 17.5902
+Bin 36 LowEdge 0.951497 Content 290.125 Error 17.0331
+Bin 37 LowEdge 0.955163 Content 276.875 Error 16.6396
+Bin 38 LowEdge 0.958829 Content 263.375 Error 16.2288
+Bin 39 LowEdge 0.962495 Content 235.844 Error 15.3572
+Bin 40 LowEdge 0.966162 Content 212.573 Error 14.5799
+Bin 41 LowEdge 0.969828 Content 205.74 Error 14.3436
+Bin 42 LowEdge 0.973494 Content 207.448 Error 14.4031
+Bin 43 LowEdge 0.97716 Content 210.688 Error 14.5151
+Bin 44 LowEdge 0.980826 Content 212 Error 14.5602
+Bin 45 LowEdge 0.984492 Content 213.5 Error 14.6116
+Bin 46 LowEdge 0.988158 Content 215 Error 14.6629
+Bin 47 LowEdge 0.991824 Content 213.5 Error 14.6116
+Bin 48 LowEdge 0.99549 Content 209.25 Error 14.4655
+Bin 49 LowEdge 0.999156 Content 195 Error 13.9642
+Bin 50 LowEdge 1.00282 Content 165 Error 12.8452
+Bin 51 LowEdge 1.00649 Content 136.917 Error 11.7011
+Bin 52 LowEdge 1.01015 Content 118.333 Error 10.8781
+Bin 53 LowEdge 1.01382 Content 96.1667 Error 9.80646
+Bin 54 LowEdge 1.01749 Content 77 Error 8.77496
+Bin 55 LowEdge 1.02115 Content 69 Error 8.30662
+Bin 56 LowEdge 1.02482 Content 67 Error 8.18535
+Bin 57 LowEdge 1.02848 Content 65 Error 8.06226
+Bin 58 LowEdge 1.03215 Content 60.25 Error 7.76209
+Bin 59 LowEdge 1.03582 Content 52 Error 7.2111
+Bin 60 LowEdge 1.03948 Content 38.3125 Error 6.18971
+Bin 61 LowEdge 1.04315 Content 23.4375 Error 4.84123
+Bin 62 LowEdge 1.04682 Content 13.5 Error 3.67423
+Bin 63 LowEdge 1.05048 Content 9.5 Error 3.08221
+Bin 64 LowEdge 1.05415 Content 8 Error 2.82843
+Bin 65 LowEdge 1.05781 Content 6.5 Error 2.54951
+Bin 66 LowEdge 1.06148 Content 5 Error 2.23607
+Bin 67 LowEdge 1.06515 Content 3.1875 Error 1.78536
+Bin 68 LowEdge 1.06881 Content 1.0625 Error 1.03078
+Bin 69 LowEdge 1.07248 Content 0 Error 0
+Bin 70 LowEdge 1.07614 Content 0 Error 0
+Bin 71 LowEdge 1.07981 Content 1 Error 1
+
+Histogram: BinnedSplineParam2
+Integral: 7867.81
+Bin 0 LowEdge 0.916272 Content 0 Error 0
+Bin 1 LowEdge 0.919933 Content 0 Error 0
+Bin 2 LowEdge 0.923594 Content 1 Error 1
+Bin 3 LowEdge 0.927255 Content 7.75 Error 2.78388
+Bin 4 LowEdge 0.930916 Content 18.25 Error 4.272
+Bin 5 LowEdge 0.934577 Content 29.9375 Error 5.47152
+Bin 6 LowEdge 0.938238 Content 45.8125 Error 6.76849
+Bin 7 LowEdge 0.941899 Content 56.3125 Error 7.50417
+Bin 8 LowEdge 0.945559 Content 57.4375 Error 7.57875
+Bin 9 LowEdge 0.94922 Content 58.75 Error 7.66485
+Bin 10 LowEdge 0.952881 Content 62.25 Error 7.88987
+Bin 11 LowEdge 0.956542 Content 73.75 Error 8.58778
+Bin 12 LowEdge 0.960203 Content 106.5 Error 10.3199
+Bin 13 LowEdge 0.963864 Content 149.5 Error 12.227
+Bin 14 LowEdge 0.967525 Content 176.25 Error 13.2759
+Bin 15 LowEdge 0.971186 Content 191.5 Error 13.8384
+Bin 16 LowEdge 0.974847 Content 208.5 Error 14.4395
+Bin 17 LowEdge 0.978508 Content 217 Error 14.7309
+Bin 18 LowEdge 0.982169 Content 227 Error 15.0665
+Bin 19 LowEdge 0.98583 Content 251.333 Error 15.8535
+Bin 20 LowEdge 0.989491 Content 267.365 Error 16.3513
+Bin 21 LowEdge 0.993151 Content 259.146 Error 16.098
+Bin 22 LowEdge 0.996812 Content 240.061 Error 15.4939
+Bin 23 LowEdge 1.00047 Content 229.512 Error 15.1497
+Bin 24 LowEdge 1.00413 Content 231.54 Error 15.2164
+Bin 25 LowEdge 1.0078 Content 240.911 Error 15.5213
+Bin 26 LowEdge 1.01146 Content 249.938 Error 15.8094
+Bin 27 LowEdge 1.01512 Content 253 Error 15.906
+Bin 28 LowEdge 1.01878 Content 253 Error 15.906
+Bin 29 LowEdge 1.02244 Content 255.875 Error 15.9961
+Bin 30 LowEdge 1.0261 Content 261.792 Error 16.18
+Bin 31 LowEdge 1.02976 Content 262.458 Error 16.2006
+Bin 32 LowEdge 1.03342 Content 252.292 Error 15.8837
+Bin 33 LowEdge 1.03708 Content 233 Error 15.2643
+Bin 34 LowEdge 1.04074 Content 215.25 Error 14.6714
+Bin 35 LowEdge 1.0444 Content 209 Error 14.4568
+Bin 36 LowEdge 1.04807 Content 207.5 Error 14.4049
+Bin 37 LowEdge 1.05173 Content 204.5 Error 14.3003
+Bin 38 LowEdge 1.05539 Content 203 Error 14.2478
+Bin 39 LowEdge 1.05905 Content 203 Error 14.2478
+Bin 40 LowEdge 1.06271 Content 194.25 Error 13.9374
+Bin 41 LowEdge 1.06637 Content 166.75 Error 12.9132
+Bin 42 LowEdge 1.07003 Content 137.75 Error 11.7367
+Bin 43 LowEdge 1.07369 Content 121.25 Error 11.0114
+Bin 44 LowEdge 1.07735 Content 106.75 Error 10.332
+Bin 45 LowEdge 1.08101 Content 92 Error 9.59166
+Bin 46 LowEdge 1.08467 Content 71.4375 Error 8.45207
+Bin 47 LowEdge 1.08834 Content 46.7083 Error 6.83435
+Bin 48 LowEdge 1.092 Content 33.2917 Error 5.76989
+Bin 49 LowEdge 1.09566 Content 28.4583 Error 5.33464
+Bin 50 LowEdge 1.09932 Content 26.1875 Error 5.11737
+Bin 51 LowEdge 1.10298 Content 26 Error 5.09902
+Bin 52 LowEdge 1.10664 Content 23 Error 4.79583
+Bin 53 LowEdge 1.1103 Content 15.25 Error 3.90512
+Bin 54 LowEdge 1.11396 Content 9 Error 3
+Bin 55 LowEdge 1.11762 Content 10.5 Error 3.24037
+Bin 56 LowEdge 1.12128 Content 16 Error 4
+Bin 57 LowEdge 1.12494 Content 17.5 Error 4.1833
+Bin 58 LowEdge 1.12861 Content 13.625 Error 3.69121
+Bin 59 LowEdge 1.13227 Content 8.125 Error 2.85044
+Bin 60 LowEdge 1.13593 Content 5 Error 2.23607
+Bin 61 LowEdge 1.13959 Content 4.5 Error 2.12132
+Bin 62 LowEdge 1.14325 Content 4 Error 2
+Bin 63 LowEdge 1.14691 Content 3.125 Error 1.76777
+Bin 64 LowEdge 1.15057 Content 2.875 Error 1.69558
+Bin 65 LowEdge 1.15423 Content 3 Error 1.73205
+Bin 66 LowEdge 1.15789 Content 3 Error 1.73205
+Bin 67 LowEdge 1.16155 Content 3 Error 1.73205
+Bin 68 LowEdge 1.16521 Content 2.75 Error 1.65831
+Bin 69 LowEdge 1.16888 Content 1.75 Error 1.32288
+Bin 70 LowEdge 1.17254 Content 0 Error 0
+Bin 71 LowEdge 1.1762 Content 1 Error 1
+
+Histogram: BinnedSplineParam3
+Integral: 7770.43
+Bin 0 LowEdge 0.689621 Content 0 Error 0
+Bin 1 LowEdge 0.69777 Content 15 Error 3.87298
+Bin 2 LowEdge 0.705919 Content 25.5 Error 5.04975
+Bin 3 LowEdge 0.714068 Content 31.8125 Error 5.64026
+Bin 4 LowEdge 0.722217 Content 38.9375 Error 6.23999
+Bin 5 LowEdge 0.730366 Content 49 Error 7
+Bin 6 LowEdge 0.738515 Content 60 Error 7.74597
+Bin 7 LowEdge 0.746665 Content 66.25 Error 8.13941
+Bin 8 LowEdge 0.754814 Content 66.4375 Error 8.15092
+Bin 9 LowEdge 0.762963 Content 64.4514 Error 8.02816
+Bin 10 LowEdge 0.771112 Content 63.0069 Error 7.93769
+Bin 11 LowEdge 0.779261 Content 65.3681 Error 8.08505
+Bin 12 LowEdge 0.78741 Content 71.4583 Error 8.4533
+Bin 13 LowEdge 0.795559 Content 75.6667 Error 8.69866
+Bin 14 LowEdge 0.803708 Content 75 Error 8.66025
+Bin 15 LowEdge 0.811857 Content 71.2083 Error 8.4385
+Bin 16 LowEdge 0.820006 Content 67.4167 Error 8.21077
+Bin 17 LowEdge 0.828156 Content 66.5417 Error 8.15731
+Bin 18 LowEdge 0.836305 Content 70.0417 Error 8.36909
+Bin 19 LowEdge 0.844454 Content 75 Error 8.66025
+Bin 20 LowEdge 0.852603 Content 77.25 Error 8.7892
+Bin 21 LowEdge 0.860752 Content 77.875 Error 8.82468
+Bin 22 LowEdge 0.868901 Content 92.25 Error 9.60469
+Bin 23 LowEdge 0.87705 Content 128.828 Error 11.3502
+Bin 24 LowEdge 0.885199 Content 162.839 Error 12.7608
+Bin 25 LowEdge 0.893348 Content 174.255 Error 13.2006
+Bin 26 LowEdge 0.901497 Content 162.401 Error 12.7437
+Bin 27 LowEdge 0.909647 Content 137.995 Error 11.7471
+Bin 28 LowEdge 0.917796 Content 122.849 Error 11.0837
+Bin 29 LowEdge 0.925945 Content 126.932 Error 11.2664
+Bin 30 LowEdge 0.934094 Content 146.859 Error 12.1186
+Bin 31 LowEdge 0.942243 Content 170 Error 13.0384
+Bin 32 LowEdge 0.950392 Content 179 Error 13.3791
+Bin 33 LowEdge 0.958541 Content 166.25 Error 12.8938
+Bin 34 LowEdge 0.96669 Content 144.802 Error 12.0334
+Bin 35 LowEdge 0.974839 Content 133.76 Error 11.5655
+Bin 36 LowEdge 0.982988 Content 118.177 Error 10.8709
+Bin 37 LowEdge 0.991138 Content 84.2188 Error 9.17708
+Bin 38 LowEdge 0.999287 Content 63.1094 Error 7.94414
+Bin 39 LowEdge 1.00744 Content 76.6615 Error 8.75565
+Bin 40 LowEdge 1.01558 Content 99.7448 Error 9.98723
+Bin 41 LowEdge 1.02373 Content 107.099 Error 10.3489
+Bin 42 LowEdge 1.03188 Content 104.661 Error 10.2304
+Bin 43 LowEdge 1.04003 Content 107.932 Error 10.389
+Bin 44 LowEdge 1.04818 Content 131.349 Error 11.4608
+Bin 45 LowEdge 1.05633 Content 175.109 Error 13.2329
+Bin 46 LowEdge 1.06448 Content 217.427 Error 14.7454
+Bin 47 LowEdge 1.07263 Content 238.885 Error 15.4559
+Bin 48 LowEdge 1.08078 Content 240.802 Error 15.5178
+Bin 49 LowEdge 1.08893 Content 232.125 Error 15.2356
+Bin 50 LowEdge 1.09708 Content 222.26 Error 14.9084
+Bin 51 LowEdge 1.10522 Content 219.677 Error 14.8215
+Bin 52 LowEdge 1.11337 Content 217.885 Error 14.7609
+Bin 53 LowEdge 1.12152 Content 212.156 Error 14.5656
+Bin 54 LowEdge 1.12967 Content 205.281 Error 14.3276
+Bin 55 LowEdge 1.13782 Content 193.531 Error 13.9116
+Bin 56 LowEdge 1.14597 Content 179.844 Error 13.4106
+Bin 57 LowEdge 1.15412 Content 168 Error 12.9615
+Bin 58 LowEdge 1.16227 Content 153.5 Error 12.3895
+Bin 59 LowEdge 1.17042 Content 134.5 Error 11.5974
+Bin 60 LowEdge 1.17857 Content 119 Error 10.9087
+Bin 61 LowEdge 1.18672 Content 110.25 Error 10.5
+Bin 62 LowEdge 1.19487 Content 95.5 Error 9.77241
+Bin 63 LowEdge 1.20301 Content 72.5 Error 8.51469
+Bin 64 LowEdge 1.21116 Content 48.625 Error 6.97316
+Bin 65 LowEdge 1.21931 Content 29.875 Error 5.4658
+Bin 66 LowEdge 1.22746 Content 23 Error 4.79583
+Bin 67 LowEdge 1.23561 Content 19.5 Error 4.41588
+Bin 68 LowEdge 1.24376 Content 12.25 Error 3.5
+Bin 69 LowEdge 1.25191 Content 7.75 Error 2.78388
+Bin 70 LowEdge 1.26006 Content 6 Error 2.44949
+Bin 71 LowEdge 1.26821 Content 1 Error 1
+
+Histogram: BinnedSplineParam4
+Integral: 7994.61
+Bin 0 LowEdge 0.425508 Content 0 Error 0
+Bin 1 LowEdge 0.43685 Content 11 Error 3.31662
+Bin 2 LowEdge 0.448192 Content 11 Error 3.31662
+Bin 3 LowEdge 0.459535 Content 11 Error 3.31662
+Bin 4 LowEdge 0.470877 Content 12.75 Error 3.57071
+Bin 5 LowEdge 0.482219 Content 24 Error 4.89898
+Bin 6 LowEdge 0.493561 Content 41.25 Error 6.42262
+Bin 7 LowEdge 0.504904 Content 49 Error 7
+Bin 8 LowEdge 0.516246 Content 53.25 Error 7.29726
+Bin 9 LowEdge 0.527588 Content 63.75 Error 7.98436
+Bin 10 LowEdge 0.53893 Content 97.0625 Error 9.85203
+Bin 11 LowEdge 0.550272 Content 154 Error 12.4097
+Bin 12 LowEdge 0.561615 Content 189.677 Error 13.7723
+Bin 13 LowEdge 0.572957 Content 193.635 Error 13.9153
+Bin 14 LowEdge 0.584299 Content 182.302 Error 13.5019
+Bin 15 LowEdge 0.595641 Content 163.531 Error 12.7879
+Bin 16 LowEdge 0.606984 Content 151.625 Error 12.3136
+Bin 17 LowEdge 0.618326 Content 149 Error 12.2066
+Bin 18 LowEdge 0.629668 Content 149 Error 12.2066
+Bin 19 LowEdge 0.64101 Content 166.375 Error 12.8986
+Bin 20 LowEdge 0.652353 Content 209.125 Error 14.4612
+Bin 21 LowEdge 0.663695 Content 256.031 Error 16.001
+Bin 22 LowEdge 0.675037 Content 292.844 Error 17.1127
+Bin 23 LowEdge 0.686379 Content 299.844 Error 17.316
+Bin 24 LowEdge 0.697721 Content 259.719 Error 16.1158
+Bin 25 LowEdge 0.709064 Content 202.062 Error 14.2149
+Bin 26 LowEdge 0.720406 Content 166.688 Error 12.9108
+Bin 27 LowEdge 0.731748 Content 149.062 Error 12.2091
+Bin 28 LowEdge 0.74309 Content 138.5 Error 11.7686
+Bin 29 LowEdge 0.754433 Content 135.125 Error 11.6243
+Bin 30 LowEdge 0.765775 Content 133.375 Error 11.5488
+Bin 31 LowEdge 0.777117 Content 132.75 Error 11.5217
+Bin 32 LowEdge 0.788459 Content 137 Error 11.7047
+Bin 33 LowEdge 0.799802 Content 147.125 Error 12.1295
+Bin 34 LowEdge 0.811144 Content 155.625 Error 12.475
+Bin 35 LowEdge 0.822486 Content 159.031 Error 12.6108
+Bin 36 LowEdge 0.833828 Content 161.344 Error 12.7021
+Bin 37 LowEdge 0.84517 Content 158.594 Error 12.5934
+Bin 38 LowEdge 0.856513 Content 147.469 Error 12.1437
+Bin 39 LowEdge 0.867855 Content 124.25 Error 11.1467
+Bin 40 LowEdge 0.879197 Content 89.1319 Error 9.44097
+Bin 41 LowEdge 0.890539 Content 63.5764 Error 7.97348
+Bin 42 LowEdge 0.901882 Content 60.0486 Error 7.7491
+Bin 43 LowEdge 0.913224 Content 76.1458 Error 8.72616
+Bin 44 LowEdge 0.924566 Content 102.042 Error 10.1016
+Bin 45 LowEdge 0.935908 Content 118.562 Error 10.8886
+Bin 46 LowEdge 0.947251 Content 122.25 Error 11.0567
+Bin 47 LowEdge 0.958593 Content 125.188 Error 11.1887
+Bin 48 LowEdge 0.969935 Content 131.062 Error 11.4483
+Bin 49 LowEdge 0.981277 Content 123.625 Error 11.1187
+Bin 50 LowEdge 0.992619 Content 102.875 Error 10.1427
+Bin 51 LowEdge 1.00396 Content 93.0625 Error 9.64689
+Bin 52 LowEdge 1.0153 Content 92.9375 Error 9.64041
+Bin 53 LowEdge 1.02665 Content 91.25 Error 9.55249
+Bin 54 LowEdge 1.03799 Content 92.25 Error 9.60469
+Bin 55 LowEdge 1.04933 Content 96.1875 Error 9.80752
+Bin 56 LowEdge 1.06067 Content 104.99 Error 10.2464
+Bin 57 LowEdge 1.07202 Content 119.556 Error 10.9341
+Bin 58 LowEdge 1.08336 Content 123.653 Error 11.1199
+Bin 59 LowEdge 1.0947 Content 105.139 Error 10.2537
+Bin 60 LowEdge 1.10604 Content 76.4062 Error 8.74107
+Bin 61 LowEdge 1.11738 Content 57.3333 Error 7.57188
+Bin 62 LowEdge 1.12873 Content 50.6319 Error 7.11561
+Bin 63 LowEdge 1.14007 Content 54.9097 Error 7.41011
+Bin 64 LowEdge 1.15141 Content 67.6319 Error 8.22386
+Bin 65 LowEdge 1.16275 Content 72.4792 Error 8.51347
+Bin 66 LowEdge 1.1741 Content 58.9167 Error 7.67572
+Bin 67 LowEdge 1.18544 Content 36 Error 6
+Bin 68 LowEdge 1.19678 Content 20.375 Error 4.51387
+Bin 69 LowEdge 1.20812 Content 15.125 Error 3.88909
+Bin 70 LowEdge 1.21946 Content 12.5 Error 3.53553
+Bin 71 LowEdge 1.23081 Content 0 Error 0
+
+Histogram: BinnedSplineParam5
+Integral: 8163.58
+Bin 0 LowEdge 0.845798 Content 0 Error 0
+Bin 1 LowEdge 0.862051 Content 0 Error 0
+Bin 2 LowEdge 0.878304 Content 0 Error 0
+Bin 3 LowEdge 0.894556 Content 0 Error 0
+Bin 4 LowEdge 0.910809 Content 0 Error 0
+Bin 5 LowEdge 0.927062 Content 0 Error 0
+Bin 6 LowEdge 0.943315 Content 0 Error 0
+Bin 7 LowEdge 0.959568 Content 0 Error 0
+Bin 8 LowEdge 0.97582 Content 0 Error 0
+Bin 9 LowEdge 0.992073 Content 0 Error 0
+Bin 10 LowEdge 1.00833 Content 0 Error 0
+Bin 11 LowEdge 1.02458 Content 0 Error 0
+Bin 12 LowEdge 1.04083 Content 0 Error 0
+Bin 13 LowEdge 1.05708 Content 0 Error 0
+Bin 14 LowEdge 1.07334 Content 0 Error 0
+Bin 15 LowEdge 1.08959 Content 0 Error 0
+Bin 16 LowEdge 1.10584 Content 4.5 Error 2.12132
+Bin 17 LowEdge 1.1221 Content 16.875 Error 4.10792
+Bin 18 LowEdge 1.13835 Content 53.375 Error 7.30582
+Bin 19 LowEdge 1.1546 Content 117.958 Error 10.8609
+Bin 20 LowEdge 1.17085 Content 163.792 Error 12.7981
+Bin 21 LowEdge 1.18711 Content 170.458 Error 13.056
+Bin 22 LowEdge 1.20336 Content 165.375 Error 12.8598
+Bin 23 LowEdge 1.21961 Content 164 Error 12.8062
+Bin 24 LowEdge 1.23586 Content 168.25 Error 12.9711
+Bin 25 LowEdge 1.25212 Content 175.75 Error 13.2571
+Bin 26 LowEdge 1.26837 Content 187.031 Error 13.6759
+Bin 27 LowEdge 1.28462 Content 202.094 Error 14.216
+Bin 28 LowEdge 1.30088 Content 209.625 Error 14.4784
+Bin 29 LowEdge 1.31713 Content 222 Error 14.8997
+Bin 30 LowEdge 1.33338 Content 247.667 Error 15.7374
+Bin 31 LowEdge 1.34963 Content 251.333 Error 15.8535
+Bin 32 LowEdge 1.36589 Content 207.698 Error 14.4117
+Bin 33 LowEdge 1.38214 Content 146.469 Error 12.1024
+Bin 34 LowEdge 1.39839 Content 113.708 Error 10.6634
+Bin 35 LowEdge 1.41465 Content 106.542 Error 10.3219
+Bin 36 LowEdge 1.4309 Content 107.25 Error 10.3562
+Bin 37 LowEdge 1.44715 Content 123.25 Error 11.1018
+Bin 38 LowEdge 1.4634 Content 149.25 Error 12.2168
+Bin 39 LowEdge 1.47966 Content 158.333 Error 12.5831
+Bin 40 LowEdge 1.49591 Content 142 Error 11.9164
+Bin 41 LowEdge 1.51216 Content 114 Error 10.6771
+Bin 42 LowEdge 1.52842 Content 82.4479 Error 9.08008
+Bin 43 LowEdge 1.54467 Content 55.3229 Error 7.43794
+Bin 44 LowEdge 1.56092 Content 43.2396 Error 6.57568
+Bin 45 LowEdge 1.57717 Content 40.125 Error 6.33443
+Bin 46 LowEdge 1.59343 Content 38.8229 Error 6.2308
+Bin 47 LowEdge 1.60968 Content 37.5833 Error 6.13052
+Bin 48 LowEdge 1.62593 Content 35.1667 Error 5.93015
+Bin 49 LowEdge 1.64218 Content 47.3646 Error 6.88219
+Bin 50 LowEdge 1.65844 Content 75.5729 Error 8.69327
+Bin 51 LowEdge 1.67469 Content 98.0417 Error 9.9016
+Bin 52 LowEdge 1.69094 Content 110.208 Error 10.498
+Bin 53 LowEdge 1.7072 Content 113.042 Error 10.6321
+Bin 54 LowEdge 1.72345 Content 109.562 Error 10.4672
+Bin 55 LowEdge 1.7397 Content 107.938 Error 10.3893
+Bin 56 LowEdge 1.75595 Content 109.562 Error 10.4672
+Bin 57 LowEdge 1.77221 Content 116.5 Error 10.7935
+Bin 58 LowEdge 1.78846 Content 129 Error 11.3578
+Bin 59 LowEdge 1.80471 Content 150.104 Error 12.2517
+Bin 60 LowEdge 1.82097 Content 177.396 Error 13.319
+Bin 61 LowEdge 1.83722 Content 192.333 Error 13.8684
+Bin 62 LowEdge 1.85347 Content 178 Error 13.3417
+Bin 63 LowEdge 1.86972 Content 146.333 Error 12.0968
+Bin 64 LowEdge 1.88598 Content 137.5 Error 11.726
+Bin 65 LowEdge 1.90223 Content 175.854 Error 13.261
+Bin 66 LowEdge 1.91848 Content 230.979 Error 15.198
+Bin 67 LowEdge 1.93473 Content 298.438 Error 17.2753
+Bin 68 LowEdge 1.95099 Content 384.562 Error 19.6103
+Bin 69 LowEdge 1.96724 Content 427 Error 20.664
+Bin 70 LowEdge 1.98349 Content 427 Error 20.664
+Bin 71 LowEdge 1.99975 Content 4 Error 2
+
+Histogram: EResLep
+Integral: 7930.21
+Bin 0 LowEdge -0.00115092 Content 0 Error 0
+Bin 1 LowEdge -0.00107649 Content 0 Error 0
+Bin 2 LowEdge -0.00100207 Content 0 Error 0
+Bin 3 LowEdge -0.000927641 Content 0 Error 0
+Bin 4 LowEdge -0.000853216 Content 0 Error 0
+Bin 5 LowEdge -0.00077879 Content 0 Error 0
+Bin 6 LowEdge -0.000704364 Content 0 Error 0
+Bin 7 LowEdge -0.000629938 Content 0 Error 0
+Bin 8 LowEdge -0.000555512 Content 0 Error 0
+Bin 9 LowEdge -0.000481087 Content 0 Error 0
+Bin 10 LowEdge -0.000406661 Content 0 Error 0
+Bin 11 LowEdge -0.000332235 Content 0 Error 0
+Bin 12 LowEdge -0.000257809 Content 0 Error 0
+Bin 13 LowEdge -0.000183383 Content 0 Error 0
+Bin 14 LowEdge -0.000108957 Content 0 Error 0
+Bin 15 LowEdge -3.45316e-05 Content 0 Error 0
+Bin 16 LowEdge 3.98942e-05 Content 0 Error 0
+Bin 17 LowEdge 0.00011432 Content 0 Error 0
+Bin 18 LowEdge 0.000188746 Content 0 Error 0
+Bin 19 LowEdge 0.000263172 Content 0 Error 0
+Bin 20 LowEdge 0.000337597 Content 0 Error 0
+Bin 21 LowEdge 0.000412023 Content 0 Error 0
+Bin 22 LowEdge 0.000486449 Content 0 Error 0
+Bin 23 LowEdge 0.000560875 Content 0 Error 0
+Bin 24 LowEdge 0.000635301 Content 0 Error 0
+Bin 25 LowEdge 0.000709727 Content 0 Error 0
+Bin 26 LowEdge 0.000784152 Content 0 Error 0
+Bin 27 LowEdge 0.000858578 Content 0 Error 0
+Bin 28 LowEdge 0.000933004 Content 1.5 Error 1.22474
+Bin 29 LowEdge 0.00100743 Content 6.58333 Error 2.5658
+Bin 30 LowEdge 0.00108186 Content 12.4167 Error 3.52373
+Bin 31 LowEdge 0.00115628 Content 18.3333 Error 4.28174
+Bin 32 LowEdge 0.00123071 Content 25.5 Error 5.04975
+Bin 33 LowEdge 0.00130513 Content 32.25 Error 5.67891
+Bin 34 LowEdge 0.00137956 Content 38.75 Error 6.22495
+Bin 35 LowEdge 0.00145398 Content 42 Error 6.48074
+Bin 36 LowEdge 0.00152841 Content 47.75 Error 6.91014
+Bin 37 LowEdge 0.00160284 Content 63.3125 Error 7.95692
+Bin 38 LowEdge 0.00167726 Content 96.625 Error 9.8298
+Bin 39 LowEdge 0.00175169 Content 149.125 Error 12.2117
+Bin 40 LowEdge 0.00182611 Content 187.125 Error 13.6794
+Bin 41 LowEdge 0.00190054 Content 194.625 Error 13.9508
+Bin 42 LowEdge 0.00197497 Content 196.319 Error 14.0114
+Bin 43 LowEdge 0.00204939 Content 212.097 Error 14.5636
+Bin 44 LowEdge 0.00212382 Content 239.924 Error 15.4895
+Bin 45 LowEdge 0.00219824 Content 264.743 Error 16.2709
+Bin 46 LowEdge 0.00227267 Content 276.049 Error 16.6147
+Bin 47 LowEdge 0.00234709 Content 269.576 Error 16.4188
+Bin 48 LowEdge 0.00242152 Content 253.396 Error 15.9184
+Bin 49 LowEdge 0.00249595 Content 247.667 Error 15.7374
+Bin 50 LowEdge 0.00257037 Content 260 Error 16.1245
+Bin 51 LowEdge 0.0026448 Content 277.083 Error 16.6458
+Bin 52 LowEdge 0.00271922 Content 300.531 Error 17.3358
+Bin 53 LowEdge 0.00279365 Content 341.052 Error 18.4676
+Bin 54 LowEdge 0.00286808 Content 371 Error 19.2614
+Bin 55 LowEdge 0.0029425 Content 364 Error 19.0788
+Bin 56 LowEdge 0.00301693 Content 340 Error 18.4391
+Bin 57 LowEdge 0.00309135 Content 314.969 Error 17.7474
+Bin 58 LowEdge 0.00316578 Content 287.156 Error 16.9457
+Bin 59 LowEdge 0.0032402 Content 272.625 Error 16.5114
+Bin 60 LowEdge 0.00331463 Content 271.375 Error 16.4735
+Bin 61 LowEdge 0.00338906 Content 268.5 Error 16.386
+Bin 62 LowEdge 0.00346348 Content 264 Error 16.2481
+Bin 63 LowEdge 0.00353791 Content 260.75 Error 16.1478
+Bin 64 LowEdge 0.00361233 Content 248.625 Error 15.7678
+Bin 65 LowEdge 0.00368676 Content 205.875 Error 14.3483
+Bin 66 LowEdge 0.00376119 Content 148.25 Error 12.1758
+Bin 67 LowEdge 0.00383561 Content 116 Error 10.7703
+Bin 68 LowEdge 0.00391004 Content 89.6875 Error 9.47035
+Bin 69 LowEdge 0.00398446 Content 45.0625 Error 6.71286
+Bin 70 LowEdge 0.00405889 Content 8 Error 2.82843
+Bin 71 LowEdge 0.00413331 Content 1 Error 1
+
+Histogram: EResTot
+Integral: 7871.79
+Bin 0 LowEdge -0.00454978 Content 0 Error 0
+Bin 1 LowEdge -0.00448211 Content 6 Error 2.44949
+Bin 2 LowEdge -0.00441444 Content 9.8125 Error 3.13249
+Bin 3 LowEdge -0.00434678 Content 20.1979 Error 4.49421
+Bin 4 LowEdge -0.00427911 Content 32.9896 Error 5.74366
+Bin 5 LowEdge -0.00421144 Content 42.3229 Error 6.50561
+Bin 6 LowEdge -0.00414378 Content 59.5938 Error 7.7197
+Bin 7 LowEdge -0.00407611 Content 87 Error 9.32738
+Bin 8 LowEdge -0.00400844 Content 112.25 Error 10.5948
+Bin 9 LowEdge -0.00394078 Content 139 Error 11.7898
+Bin 10 LowEdge -0.00387311 Content 173.062 Error 13.1553
+Bin 11 LowEdge -0.00380544 Content 204.188 Error 14.2894
+Bin 12 LowEdge -0.00373778 Content 230.125 Error 15.1699
+Bin 13 LowEdge -0.00367011 Content 251.875 Error 15.8706
+Bin 14 LowEdge -0.00360244 Content 259.375 Error 16.1051
+Bin 15 LowEdge -0.00353478 Content 257.125 Error 16.0351
+Bin 16 LowEdge -0.00346711 Content 271.75 Error 16.4848
+Bin 17 LowEdge -0.00339944 Content 303.25 Error 17.4141
+Bin 18 LowEdge -0.00333178 Content 315.938 Error 17.7746
+Bin 19 LowEdge -0.00326411 Content 309.812 Error 17.6015
+Bin 20 LowEdge -0.00319644 Content 306.75 Error 17.5143
+Bin 21 LowEdge -0.00312878 Content 303 Error 17.4069
+Bin 22 LowEdge -0.00306111 Content 295.5 Error 17.1901
+Bin 23 LowEdge -0.00299344 Content 289.906 Error 17.0266
+Bin 24 LowEdge -0.00292578 Content 286.219 Error 16.918
+Bin 25 LowEdge -0.00285811 Content 281.75 Error 16.7854
+Bin 26 LowEdge -0.00279044 Content 276 Error 16.6132
+Bin 27 LowEdge -0.00272278 Content 274 Error 16.5529
+Bin 28 LowEdge -0.00265511 Content 287.875 Error 16.9669
+Bin 29 LowEdge -0.00258744 Content 313.349 Error 17.7017
+Bin 30 LowEdge -0.00251978 Content 319.745 Error 17.8814
+Bin 31 LowEdge -0.00245211 Content 288.036 Error 16.9716
+Bin 32 LowEdge -0.00238444 Content 242.953 Error 15.587
+Bin 33 LowEdge -0.00231678 Content 216 Error 14.6969
+Bin 34 LowEdge -0.00224911 Content 199 Error 14.1067
+Bin 35 LowEdge -0.00218144 Content 181.25 Error 13.4629
+Bin 36 LowEdge -0.00211378 Content 154.688 Error 12.4373
+Bin 37 LowEdge -0.00204611 Content 115.938 Error 10.7674
+Bin 38 LowEdge -0.00197844 Content 78.6979 Error 8.87118
+Bin 39 LowEdge -0.00191078 Content 43.7396 Error 6.61359
+Bin 40 LowEdge -0.00184311 Content 17.5729 Error 4.19201
+Bin 41 LowEdge -0.00177544 Content 7.28125 Error 2.69838
+Bin 42 LowEdge -0.00170778 Content 4.5625 Error 2.136
+Bin 43 LowEdge -0.00164011 Content 2.1875 Error 1.47902
+Bin 44 LowEdge -0.00157244 Content 0.125 Error 0.353553
+Bin 45 LowEdge -0.00150478 Content 0 Error 0
+Bin 46 LowEdge -0.00143711 Content 0 Error 0
+Bin 47 LowEdge -0.00136944 Content 0 Error 0
+Bin 48 LowEdge -0.00130178 Content 0 Error 0
+Bin 49 LowEdge -0.00123411 Content 0 Error 0
+Bin 50 LowEdge -0.00116644 Content 0 Error 0
+Bin 51 LowEdge -0.00109878 Content 0 Error 0
+Bin 52 LowEdge -0.00103111 Content 0 Error 0
+Bin 53 LowEdge -0.000963443 Content 0 Error 0
+Bin 54 LowEdge -0.000895776 Content 0 Error 0
+Bin 55 LowEdge -0.00082811 Content 0 Error 0
+Bin 56 LowEdge -0.000760443 Content 0 Error 0
+Bin 57 LowEdge -0.000692776 Content 0 Error 0
+Bin 58 LowEdge -0.00062511 Content 0 Error 0
+Bin 59 LowEdge -0.000557443 Content 0 Error 0
+Bin 60 LowEdge -0.000489776 Content 0 Error 0
+Bin 61 LowEdge -0.00042211 Content 0 Error 0
+Bin 62 LowEdge -0.000354443 Content 0 Error 0
+Bin 63 LowEdge -0.000286776 Content 0 Error 0
+Bin 64 LowEdge -0.00021911 Content 0 Error 0
+Bin 65 LowEdge -0.000151443 Content 0 Error 0
+Bin 66 LowEdge -8.37763e-05 Content 0 Error 0
+Bin 67 LowEdge -1.61096e-05 Content 0 Error 0
+Bin 68 LowEdge 5.15571e-05 Content 0 Error 0
+Bin 69 LowEdge 0.000119224 Content 0 Error 0
+Bin 70 LowEdge 0.00018689 Content 0 Error 0
+Bin 71 LowEdge 0.000254557 Content 0 Error 0
+
+Histogram: sin2th_12
+Integral: 7770.43
+Bin 0 LowEdge 0.288848 Content 0 Error 0
+Bin 1 LowEdge 0.289325 Content 15 Error 3.87298
+Bin 2 LowEdge 0.289801 Content 25.5 Error 5.04975
+Bin 3 LowEdge 0.290278 Content 31.8125 Error 5.64026
+Bin 4 LowEdge 0.290755 Content 38.9375 Error 6.23999
+Bin 5 LowEdge 0.291231 Content 49 Error 7
+Bin 6 LowEdge 0.291708 Content 60 Error 7.74597
+Bin 7 LowEdge 0.292184 Content 66.25 Error 8.13941
+Bin 8 LowEdge 0.292661 Content 66.4375 Error 8.15092
+Bin 9 LowEdge 0.293137 Content 64.4514 Error 8.02816
+Bin 10 LowEdge 0.293614 Content 63.0069 Error 7.93769
+Bin 11 LowEdge 0.294091 Content 65.3681 Error 8.08505
+Bin 12 LowEdge 0.294567 Content 71.4583 Error 8.4533
+Bin 13 LowEdge 0.295044 Content 75.6667 Error 8.69866
+Bin 14 LowEdge 0.29552 Content 75 Error 8.66025
+Bin 15 LowEdge 0.295997 Content 71.2083 Error 8.4385
+Bin 16 LowEdge 0.296473 Content 67.4167 Error 8.21077
+Bin 17 LowEdge 0.29695 Content 66.5417 Error 8.15731
+Bin 18 LowEdge 0.297427 Content 70.0417 Error 8.36909
+Bin 19 LowEdge 0.297903 Content 75 Error 8.66025
+Bin 20 LowEdge 0.29838 Content 77.25 Error 8.7892
+Bin 21 LowEdge 0.298856 Content 77.875 Error 8.82468
+Bin 22 LowEdge 0.299333 Content 92.25 Error 9.60469
+Bin 23 LowEdge 0.29981 Content 128.828 Error 11.3502
+Bin 24 LowEdge 0.300286 Content 162.839 Error 12.7608
+Bin 25 LowEdge 0.300763 Content 174.255 Error 13.2006
+Bin 26 LowEdge 0.301239 Content 162.401 Error 12.7437
+Bin 27 LowEdge 0.301716 Content 137.995 Error 11.7471
+Bin 28 LowEdge 0.302192 Content 122.849 Error 11.0837
+Bin 29 LowEdge 0.302669 Content 126.932 Error 11.2664
+Bin 30 LowEdge 0.303146 Content 146.859 Error 12.1186
+Bin 31 LowEdge 0.303622 Content 170 Error 13.0384
+Bin 32 LowEdge 0.304099 Content 179 Error 13.3791
+Bin 33 LowEdge 0.304575 Content 166.25 Error 12.8938
+Bin 34 LowEdge 0.305052 Content 144.802 Error 12.0334
+Bin 35 LowEdge 0.305529 Content 133.76 Error 11.5655
+Bin 36 LowEdge 0.306005 Content 118.177 Error 10.8709
+Bin 37 LowEdge 0.306482 Content 84.2188 Error 9.17708
+Bin 38 LowEdge 0.306958 Content 63.1094 Error 7.94414
+Bin 39 LowEdge 0.307435 Content 76.6615 Error 8.75565
+Bin 40 LowEdge 0.307911 Content 99.7448 Error 9.98723
+Bin 41 LowEdge 0.308388 Content 107.099 Error 10.3489
+Bin 42 LowEdge 0.308865 Content 104.661 Error 10.2304
+Bin 43 LowEdge 0.309341 Content 107.932 Error 10.389
+Bin 44 LowEdge 0.309818 Content 131.349 Error 11.4608
+Bin 45 LowEdge 0.310294 Content 175.109 Error 13.2329
+Bin 46 LowEdge 0.310771 Content 217.427 Error 14.7454
+Bin 47 LowEdge 0.311248 Content 238.885 Error 15.4559
+Bin 48 LowEdge 0.311724 Content 240.802 Error 15.5178
+Bin 49 LowEdge 0.312201 Content 232.125 Error 15.2356
+Bin 50 LowEdge 0.312677 Content 222.26 Error 14.9084
+Bin 51 LowEdge 0.313154 Content 219.677 Error 14.8215
+Bin 52 LowEdge 0.31363 Content 217.885 Error 14.7609
+Bin 53 LowEdge 0.314107 Content 212.156 Error 14.5656
+Bin 54 LowEdge 0.314584 Content 205.281 Error 14.3276
+Bin 55 LowEdge 0.31506 Content 193.531 Error 13.9116
+Bin 56 LowEdge 0.315537 Content 179.844 Error 13.4106
+Bin 57 LowEdge 0.316013 Content 168 Error 12.9615
+Bin 58 LowEdge 0.31649 Content 153.5 Error 12.3895
+Bin 59 LowEdge 0.316966 Content 134.5 Error 11.5974
+Bin 60 LowEdge 0.317443 Content 119 Error 10.9087
+Bin 61 LowEdge 0.31792 Content 110.25 Error 10.5
+Bin 62 LowEdge 0.318396 Content 95.5 Error 9.77241
+Bin 63 LowEdge 0.318873 Content 72.5 Error 8.51469
+Bin 64 LowEdge 0.319349 Content 48.625 Error 6.97316
+Bin 65 LowEdge 0.319826 Content 29.875 Error 5.4658
+Bin 66 LowEdge 0.320303 Content 23 Error 4.79583
+Bin 67 LowEdge 0.320779 Content 19.5 Error 4.41588
+Bin 68 LowEdge 0.321256 Content 12.25 Error 3.5
+Bin 69 LowEdge 0.321732 Content 7.75 Error 2.78388
+Bin 70 LowEdge 0.322209 Content 6 Error 2.44949
+Bin 71 LowEdge 0.322685 Content 1 Error 1
+
+Histogram: sin2th_23
+Integral: 8021.82
+Bin 0 LowEdge 0.467251 Content 0 Error 0
+Bin 1 LowEdge 0.468464 Content 12 Error 3.4641
+Bin 2 LowEdge 0.469677 Content 16.5 Error 4.06202
+Bin 3 LowEdge 0.47089 Content 28.25 Error 5.31507
+Bin 4 LowEdge 0.472103 Content 41 Error 6.40312
+Bin 5 LowEdge 0.473316 Content 60.25 Error 7.76209
+Bin 6 LowEdge 0.474529 Content 91 Error 9.53939
+Bin 7 LowEdge 0.475742 Content 117.25 Error 10.8282
+Bin 8 LowEdge 0.476955 Content 130.75 Error 11.4346
+Bin 9 LowEdge 0.478168 Content 134.75 Error 11.6082
+Bin 10 LowEdge 0.479381 Content 129.75 Error 11.3908
+Bin 11 LowEdge 0.480594 Content 107.906 Error 10.3878
+Bin 12 LowEdge 0.481807 Content 72.0625 Error 8.48896
+Bin 13 LowEdge 0.48302 Content 51.4375 Error 7.17199
+Bin 14 LowEdge 0.484233 Content 64.5625 Error 8.03508
+Bin 15 LowEdge 0.485445 Content 91.2812 Error 9.55412
+Bin 16 LowEdge 0.486658 Content 104.25 Error 10.2103
+Bin 17 LowEdge 0.487871 Content 106.75 Error 10.332
+Bin 18 LowEdge 0.489084 Content 108 Error 10.3923
+Bin 19 LowEdge 0.490297 Content 112 Error 10.583
+Bin 20 LowEdge 0.49151 Content 120.5 Error 10.9772
+Bin 21 LowEdge 0.492723 Content 125.5 Error 11.2027
+Bin 22 LowEdge 0.493936 Content 126 Error 11.225
+Bin 23 LowEdge 0.495149 Content 132.5 Error 11.5109
+Bin 24 LowEdge 0.496362 Content 145.5 Error 12.0623
+Bin 25 LowEdge 0.497575 Content 154.188 Error 12.4172
+Bin 26 LowEdge 0.498788 Content 165.312 Error 12.8574
+Bin 27 LowEdge 0.500001 Content 193.406 Error 13.9071
+Bin 28 LowEdge 0.501214 Content 232.75 Error 15.2561
+Bin 29 LowEdge 0.502427 Content 260.167 Error 16.1297
+Bin 30 LowEdge 0.503639 Content 257.958 Error 16.0611
+Bin 31 LowEdge 0.504852 Content 232.167 Error 15.237
+Bin 32 LowEdge 0.506065 Content 192.594 Error 13.8778
+Bin 33 LowEdge 0.507278 Content 148.125 Error 12.1707
+Bin 34 LowEdge 0.508491 Content 118 Error 10.8628
+Bin 35 LowEdge 0.509704 Content 104.667 Error 10.2307
+Bin 36 LowEdge 0.510917 Content 99.9271 Error 9.99635
+Bin 37 LowEdge 0.51213 Content 103.948 Error 10.1955
+Bin 38 LowEdge 0.513343 Content 119 Error 10.9087
+Bin 39 LowEdge 0.514556 Content 155.25 Error 12.4599
+Bin 40 LowEdge 0.515769 Content 208.281 Error 14.432
+Bin 41 LowEdge 0.516982 Content 247.708 Error 15.7388
+Bin 42 LowEdge 0.518195 Content 258.167 Error 16.0676
+Bin 43 LowEdge 0.519408 Content 241.958 Error 15.555
+Bin 44 LowEdge 0.52062 Content 215.219 Error 14.6703
+Bin 45 LowEdge 0.521833 Content 185.75 Error 13.629
+Bin 46 LowEdge 0.523046 Content 144 Error 12
+Bin 47 LowEdge 0.524259 Content 112 Error 10.583
+Bin 48 LowEdge 0.525472 Content 112.375 Error 10.6007
+Bin 49 LowEdge 0.526685 Content 126.115 Error 11.2301
+Bin 50 LowEdge 0.527898 Content 124.823 Error 11.1724
+Bin 51 LowEdge 0.529111 Content 106.24 Error 10.3073
+Bin 52 LowEdge 0.530324 Content 85.5312 Error 9.24831
+Bin 53 LowEdge 0.531537 Content 73 Error 8.544
+Bin 54 LowEdge 0.53275 Content 68.0625 Error 8.25
+Bin 55 LowEdge 0.533963 Content 66.4375 Error 8.15092
+Bin 56 LowEdge 0.535176 Content 66 Error 8.12404
+Bin 57 LowEdge 0.536389 Content 60.25 Error 7.76209
+Bin 58 LowEdge 0.537602 Content 48.875 Error 6.99107
+Bin 59 LowEdge 0.538814 Content 46.625 Error 6.82825
+Bin 60 LowEdge 0.540027 Content 63 Error 7.93725
+Bin 61 LowEdge 0.54124 Content 84.5 Error 9.19239
+Bin 62 LowEdge 0.542453 Content 97.7083 Error 9.88475
+Bin 63 LowEdge 0.543666 Content 105.955 Error 10.2934
+Bin 64 LowEdge 0.544879 Content 103.274 Error 10.1624
+Bin 65 LowEdge 0.546092 Content 80.0799 Error 8.94874
+Bin 66 LowEdge 0.547305 Content 47.4271 Error 6.88673
+Bin 67 LowEdge 0.548518 Content 25.5625 Error 5.05594
+Bin 68 LowEdge 0.549731 Content 18.4375 Error 4.29389
+Bin 69 LowEdge 0.550944 Content 16.5 Error 4.06202
+Bin 70 LowEdge 0.552157 Content 14.75 Error 3.84057
+Bin 71 LowEdge 0.55337 Content 1 Error 1
+
+Histogram: sin2th_13
+Integral: 8163.58
+Bin 0 LowEdge 0.0193015 Content 0 Error 0
+Bin 1 LowEdge 0.0195859 Content 0 Error 0
+Bin 2 LowEdge 0.0198703 Content 0 Error 0
+Bin 3 LowEdge 0.0201547 Content 0 Error 0
+Bin 4 LowEdge 0.0204392 Content 0 Error 0
+Bin 5 LowEdge 0.0207236 Content 0 Error 0
+Bin 6 LowEdge 0.021008 Content 0 Error 0
+Bin 7 LowEdge 0.0212924 Content 0 Error 0
+Bin 8 LowEdge 0.0215769 Content 0 Error 0
+Bin 9 LowEdge 0.0218613 Content 0 Error 0
+Bin 10 LowEdge 0.0221457 Content 0 Error 0
+Bin 11 LowEdge 0.0224301 Content 0 Error 0
+Bin 12 LowEdge 0.0227146 Content 0 Error 0
+Bin 13 LowEdge 0.022999 Content 0 Error 0
+Bin 14 LowEdge 0.0232834 Content 0 Error 0
+Bin 15 LowEdge 0.0235678 Content 0 Error 0
+Bin 16 LowEdge 0.0238522 Content 4.5 Error 2.12132
+Bin 17 LowEdge 0.0241367 Content 16.875 Error 4.10792
+Bin 18 LowEdge 0.0244211 Content 53.375 Error 7.30582
+Bin 19 LowEdge 0.0247055 Content 117.958 Error 10.8609
+Bin 20 LowEdge 0.0249899 Content 163.792 Error 12.7981
+Bin 21 LowEdge 0.0252744 Content 170.458 Error 13.056
+Bin 22 LowEdge 0.0255588 Content 165.375 Error 12.8598
+Bin 23 LowEdge 0.0258432 Content 164 Error 12.8062
+Bin 24 LowEdge 0.0261276 Content 168.25 Error 12.9711
+Bin 25 LowEdge 0.0264121 Content 175.75 Error 13.2571
+Bin 26 LowEdge 0.0266965 Content 187.031 Error 13.6759
+Bin 27 LowEdge 0.0269809 Content 202.094 Error 14.216
+Bin 28 LowEdge 0.0272653 Content 209.625 Error 14.4784
+Bin 29 LowEdge 0.0275498 Content 222 Error 14.8997
+Bin 30 LowEdge 0.0278342 Content 247.667 Error 15.7374
+Bin 31 LowEdge 0.0281186 Content 251.333 Error 15.8535
+Bin 32 LowEdge 0.028403 Content 207.698 Error 14.4117
+Bin 33 LowEdge 0.0286875 Content 146.469 Error 12.1024
+Bin 34 LowEdge 0.0289719 Content 113.708 Error 10.6634
+Bin 35 LowEdge 0.0292563 Content 106.542 Error 10.3219
+Bin 36 LowEdge 0.0295407 Content 107.25 Error 10.3562
+Bin 37 LowEdge 0.0298251 Content 123.25 Error 11.1018
+Bin 38 LowEdge 0.0301096 Content 149.25 Error 12.2168
+Bin 39 LowEdge 0.030394 Content 158.333 Error 12.5831
+Bin 40 LowEdge 0.0306784 Content 142 Error 11.9164
+Bin 41 LowEdge 0.0309628 Content 114 Error 10.6771
+Bin 42 LowEdge 0.0312473 Content 82.4479 Error 9.08008
+Bin 43 LowEdge 0.0315317 Content 55.3229 Error 7.43794
+Bin 44 LowEdge 0.0318161 Content 43.2396 Error 6.57568
+Bin 45 LowEdge 0.0321005 Content 40.125 Error 6.33443
+Bin 46 LowEdge 0.032385 Content 38.8229 Error 6.2308
+Bin 47 LowEdge 0.0326694 Content 37.5833 Error 6.13052
+Bin 48 LowEdge 0.0329538 Content 35.1667 Error 5.93015
+Bin 49 LowEdge 0.0332382 Content 47.3646 Error 6.88219
+Bin 50 LowEdge 0.0335227 Content 75.5729 Error 8.69327
+Bin 51 LowEdge 0.0338071 Content 98.0417 Error 9.9016
+Bin 52 LowEdge 0.0340915 Content 110.208 Error 10.498
+Bin 53 LowEdge 0.0343759 Content 113.042 Error 10.6321
+Bin 54 LowEdge 0.0346603 Content 109.562 Error 10.4672
+Bin 55 LowEdge 0.0349448 Content 107.938 Error 10.3893
+Bin 56 LowEdge 0.0352292 Content 109.562 Error 10.4672
+Bin 57 LowEdge 0.0355136 Content 116.5 Error 10.7935
+Bin 58 LowEdge 0.035798 Content 129 Error 11.3578
+Bin 59 LowEdge 0.0360825 Content 150.104 Error 12.2517
+Bin 60 LowEdge 0.0363669 Content 177.396 Error 13.319
+Bin 61 LowEdge 0.0366513 Content 192.333 Error 13.8684
+Bin 62 LowEdge 0.0369357 Content 178 Error 13.3417
+Bin 63 LowEdge 0.0372202 Content 146.333 Error 12.0968
+Bin 64 LowEdge 0.0375046 Content 137.5 Error 11.726
+Bin 65 LowEdge 0.037789 Content 175.854 Error 13.261
+Bin 66 LowEdge 0.0380734 Content 230.979 Error 15.198
+Bin 67 LowEdge 0.0383579 Content 298.438 Error 17.2753
+Bin 68 LowEdge 0.0386423 Content 384.562 Error 19.6103
+Bin 69 LowEdge 0.0389267 Content 427 Error 20.664
+Bin 70 LowEdge 0.0392111 Content 427 Error 20.664
+Bin 71 LowEdge 0.0394956 Content 4 Error 2
+
+Histogram: delm2_12
+Integral: 7930.21
+Bin 0 LowEdge 7.43678e-05 Content 0 Error 0
+Bin 1 LowEdge 7.4428e-05 Content 0 Error 0
+Bin 2 LowEdge 7.44883e-05 Content 0 Error 0
+Bin 3 LowEdge 7.45486e-05 Content 0 Error 0
+Bin 4 LowEdge 7.46089e-05 Content 0 Error 0
+Bin 5 LowEdge 7.46692e-05 Content 0 Error 0
+Bin 6 LowEdge 7.47295e-05 Content 0 Error 0
+Bin 7 LowEdge 7.47898e-05 Content 0 Error 0
+Bin 8 LowEdge 7.485e-05 Content 0 Error 0
+Bin 9 LowEdge 7.49103e-05 Content 0 Error 0
+Bin 10 LowEdge 7.49706e-05 Content 0 Error 0
+Bin 11 LowEdge 7.50309e-05 Content 0 Error 0
+Bin 12 LowEdge 7.50912e-05 Content 0 Error 0
+Bin 13 LowEdge 7.51515e-05 Content 0 Error 0
+Bin 14 LowEdge 7.52117e-05 Content 0 Error 0
+Bin 15 LowEdge 7.5272e-05 Content 0 Error 0
+Bin 16 LowEdge 7.53323e-05 Content 0 Error 0
+Bin 17 LowEdge 7.53926e-05 Content 0 Error 0
+Bin 18 LowEdge 7.54529e-05 Content 0 Error 0
+Bin 19 LowEdge 7.55132e-05 Content 0 Error 0
+Bin 20 LowEdge 7.55735e-05 Content 0 Error 0
+Bin 21 LowEdge 7.56337e-05 Content 0 Error 0
+Bin 22 LowEdge 7.5694e-05 Content 0 Error 0
+Bin 23 LowEdge 7.57543e-05 Content 0 Error 0
+Bin 24 LowEdge 7.58146e-05 Content 0 Error 0
+Bin 25 LowEdge 7.58749e-05 Content 0 Error 0
+Bin 26 LowEdge 7.59352e-05 Content 0 Error 0
+Bin 27 LowEdge 7.59954e-05 Content 0 Error 0
+Bin 28 LowEdge 7.60557e-05 Content 1.5 Error 1.22474
+Bin 29 LowEdge 7.6116e-05 Content 6.58333 Error 2.5658
+Bin 30 LowEdge 7.61763e-05 Content 12.4167 Error 3.52373
+Bin 31 LowEdge 7.62366e-05 Content 18.3333 Error 4.28174
+Bin 32 LowEdge 7.62969e-05 Content 25.5 Error 5.04975
+Bin 33 LowEdge 7.63572e-05 Content 32.25 Error 5.67891
+Bin 34 LowEdge 7.64174e-05 Content 38.75 Error 6.22495
+Bin 35 LowEdge 7.64777e-05 Content 42 Error 6.48074
+Bin 36 LowEdge 7.6538e-05 Content 47.75 Error 6.91014
+Bin 37 LowEdge 7.65983e-05 Content 63.3125 Error 7.95692
+Bin 38 LowEdge 7.66586e-05 Content 96.625 Error 9.8298
+Bin 39 LowEdge 7.67189e-05 Content 149.125 Error 12.2117
+Bin 40 LowEdge 7.67792e-05 Content 187.125 Error 13.6794
+Bin 41 LowEdge 7.68394e-05 Content 194.625 Error 13.9508
+Bin 42 LowEdge 7.68997e-05 Content 196.319 Error 14.0114
+Bin 43 LowEdge 7.696e-05 Content 212.097 Error 14.5636
+Bin 44 LowEdge 7.70203e-05 Content 239.924 Error 15.4895
+Bin 45 LowEdge 7.70806e-05 Content 264.743 Error 16.2709
+Bin 46 LowEdge 7.71409e-05 Content 276.049 Error 16.6147
+Bin 47 LowEdge 7.72011e-05 Content 269.576 Error 16.4188
+Bin 48 LowEdge 7.72614e-05 Content 253.396 Error 15.9184
+Bin 49 LowEdge 7.73217e-05 Content 247.667 Error 15.7374
+Bin 50 LowEdge 7.7382e-05 Content 260 Error 16.1245
+Bin 51 LowEdge 7.74423e-05 Content 277.083 Error 16.6458
+Bin 52 LowEdge 7.75026e-05 Content 300.531 Error 17.3358
+Bin 53 LowEdge 7.75629e-05 Content 341.052 Error 18.4676
+Bin 54 LowEdge 7.76231e-05 Content 371 Error 19.2614
+Bin 55 LowEdge 7.76834e-05 Content 364 Error 19.0788
+Bin 56 LowEdge 7.77437e-05 Content 340 Error 18.4391
+Bin 57 LowEdge 7.7804e-05 Content 314.969 Error 17.7474
+Bin 58 LowEdge 7.78643e-05 Content 287.156 Error 16.9457
+Bin 59 LowEdge 7.79246e-05 Content 272.625 Error 16.5114
+Bin 60 LowEdge 7.79849e-05 Content 271.375 Error 16.4735
+Bin 61 LowEdge 7.80451e-05 Content 268.5 Error 16.386
+Bin 62 LowEdge 7.81054e-05 Content 264 Error 16.2481
+Bin 63 LowEdge 7.81657e-05 Content 260.75 Error 16.1478
+Bin 64 LowEdge 7.8226e-05 Content 248.625 Error 15.7678
+Bin 65 LowEdge 7.82863e-05 Content 205.875 Error 14.3483
+Bin 66 LowEdge 7.83466e-05 Content 148.25 Error 12.1758
+Bin 67 LowEdge 7.84068e-05 Content 116 Error 10.7703
+Bin 68 LowEdge 7.84671e-05 Content 89.6875 Error 9.47035
+Bin 69 LowEdge 7.85274e-05 Content 45.0625 Error 6.71286
+Bin 70 LowEdge 7.85877e-05 Content 8 Error 2.82843
+Bin 71 LowEdge 7.8648e-05 Content 1 Error 1
+
+Histogram: delm2_23
+Integral: 8571.5
+Bin 0 LowEdge -0.00271418 Content 0 Error 0
+Bin 1 LowEdge -0.00263901 Content 4816 Error 69.3974
+Bin 2 LowEdge -0.00256385 Content 2536 Error 50.3587
+Bin 3 LowEdge -0.00248868 Content 666 Error 25.807
+Bin 4 LowEdge -0.00241352 Content 0 Error 0
+Bin 5 LowEdge -0.00233836 Content 0 Error 0
+Bin 6 LowEdge -0.00226319 Content 0 Error 0
+Bin 7 LowEdge -0.00218803 Content 0 Error 0
+Bin 8 LowEdge -0.00211286 Content 0 Error 0
+Bin 9 LowEdge -0.0020377 Content 0 Error 0
+Bin 10 LowEdge -0.00196254 Content 0 Error 0
+Bin 11 LowEdge -0.00188737 Content 0 Error 0
+Bin 12 LowEdge -0.00181221 Content 0 Error 0
+Bin 13 LowEdge -0.00173704 Content 0 Error 0
+Bin 14 LowEdge -0.00166188 Content 0 Error 0
+Bin 15 LowEdge -0.00158672 Content 0 Error 0
+Bin 16 LowEdge -0.00151155 Content 0 Error 0
+Bin 17 LowEdge -0.00143639 Content 0 Error 0
+Bin 18 LowEdge -0.00136123 Content 0 Error 0
+Bin 19 LowEdge -0.00128606 Content 0 Error 0
+Bin 20 LowEdge -0.0012109 Content 0 Error 0
+Bin 21 LowEdge -0.00113573 Content 0 Error 0
+Bin 22 LowEdge -0.00106057 Content 0 Error 0
+Bin 23 LowEdge -0.000985406 Content 0 Error 0
+Bin 24 LowEdge -0.000910242 Content 0 Error 0
+Bin 25 LowEdge -0.000835078 Content 0 Error 0
+Bin 26 LowEdge -0.000759914 Content 0 Error 0
+Bin 27 LowEdge -0.00068475 Content 0 Error 0
+Bin 28 LowEdge -0.000609586 Content 0 Error 0
+Bin 29 LowEdge -0.000534423 Content 0 Error 0
+Bin 30 LowEdge -0.000459259 Content 0 Error 0
+Bin 31 LowEdge -0.000384095 Content 0 Error 0
+Bin 32 LowEdge -0.000308931 Content 0 Error 0
+Bin 33 LowEdge -0.000233767 Content 0 Error 0
+Bin 34 LowEdge -0.000158603 Content 0 Error 0
+Bin 35 LowEdge -8.34393e-05 Content 0 Error 0
+Bin 36 LowEdge -8.27542e-06 Content 0 Error 0
+Bin 37 LowEdge 6.68885e-05 Content 0 Error 0
+Bin 38 LowEdge 0.000142052 Content 0 Error 0
+Bin 39 LowEdge 0.000217216 Content 0 Error 0
+Bin 40 LowEdge 0.00029238 Content 0 Error 0
+Bin 41 LowEdge 0.000367544 Content 0 Error 0
+Bin 42 LowEdge 0.000442708 Content 0 Error 0
+Bin 43 LowEdge 0.000517872 Content 0 Error 0
+Bin 44 LowEdge 0.000593036 Content 0 Error 0
+Bin 45 LowEdge 0.000668199 Content 0 Error 0
+Bin 46 LowEdge 0.000743363 Content 0 Error 0
+Bin 47 LowEdge 0.000818527 Content 0 Error 0
+Bin 48 LowEdge 0.000893691 Content 0 Error 0
+Bin 49 LowEdge 0.000968855 Content 0 Error 0
+Bin 50 LowEdge 0.00104402 Content 0 Error 0
+Bin 51 LowEdge 0.00111918 Content 0 Error 0
+Bin 52 LowEdge 0.00119435 Content 0 Error 0
+Bin 53 LowEdge 0.00126951 Content 0 Error 0
+Bin 54 LowEdge 0.00134467 Content 0 Error 0
+Bin 55 LowEdge 0.00141984 Content 0 Error 0
+Bin 56 LowEdge 0.001495 Content 0 Error 0
+Bin 57 LowEdge 0.00157017 Content 0 Error 0
+Bin 58 LowEdge 0.00164533 Content 0 Error 0
+Bin 59 LowEdge 0.00172049 Content 0 Error 0
+Bin 60 LowEdge 0.00179566 Content 0 Error 0
+Bin 61 LowEdge 0.00187082 Content 0 Error 0
+Bin 62 LowEdge 0.00194599 Content 0 Error 0
+Bin 63 LowEdge 0.00202115 Content 0 Error 0
+Bin 64 LowEdge 0.00209631 Content 0 Error 0
+Bin 65 LowEdge 0.00217148 Content 0 Error 0
+Bin 66 LowEdge 0.00224664 Content 0 Error 0
+Bin 67 LowEdge 0.0023218 Content 0 Error 0
+Bin 68 LowEdge 0.00239697 Content 47 Error 6.85565
+Bin 69 LowEdge 0.00247213 Content 176.5 Error 13.2853
+Bin 70 LowEdge 0.0025473 Content 330 Error 18.1659
+Bin 71 LowEdge 0.00262246 Content 2 Error 1.41421
+
+Histogram: delta_cp
+Integral: 8075.5
+Bin 0 LowEdge -3.23135 Content 0 Error 0
+Bin 1 LowEdge -3.14159 Content 100 Error 10
+Bin 2 LowEdge -3.05183 Content 99.25 Error 9.96243
+Bin 3 LowEdge -2.96207 Content 96.6875 Error 9.83298
+Bin 4 LowEdge -2.87231 Content 93.9583 Error 9.69321
+Bin 5 LowEdge -2.78255 Content 93.0417 Error 9.64581
+Bin 6 LowEdge -2.69279 Content 90.7083 Error 9.52409
+Bin 7 LowEdge -2.60303 Content 86.1875 Error 9.28372
+Bin 8 LowEdge -2.51327 Content 84 Error 9.16515
+Bin 9 LowEdge -2.42351 Content 83 Error 9.11043
+Bin 10 LowEdge -2.33375 Content 81 Error 9
+Bin 11 LowEdge -2.24399 Content 80 Error 8.94427
+Bin 12 LowEdge -2.15423 Content 80 Error 8.94427
+Bin 13 LowEdge -2.06447 Content 82.25 Error 9.06918
+Bin 14 LowEdge -1.97471 Content 88.25 Error 9.39415
+Bin 15 LowEdge -1.88496 Content 95.5 Error 9.77241
+Bin 16 LowEdge -1.7952 Content 100.5 Error 10.025
+Bin 17 LowEdge -1.70544 Content 103 Error 10.1489
+Bin 18 LowEdge -1.61568 Content 105.5 Error 10.2713
+Bin 19 LowEdge -1.52592 Content 107 Error 10.3441
+Bin 20 LowEdge -1.43616 Content 107 Error 10.3441
+Bin 21 LowEdge -1.3464 Content 106.583 Error 10.3239
+Bin 22 LowEdge -1.25664 Content 105.75 Error 10.2835
+Bin 23 LowEdge -1.16688 Content 111.583 Error 10.5633
+Bin 24 LowEdge -1.07712 Content 126.667 Error 11.2546
+Bin 25 LowEdge -0.987357 Content 137 Error 11.7047
+Bin 26 LowEdge -0.897598 Content 133.458 Error 11.5524
+Bin 27 LowEdge -0.807838 Content 124.792 Error 11.171
+Bin 28 LowEdge -0.718078 Content 115.875 Error 10.7645
+Bin 29 LowEdge -0.628318 Content 103.875 Error 10.1919
+Bin 30 LowEdge -0.538559 Content 96.0833 Error 9.80221
+Bin 31 LowEdge -0.448799 Content 95 Error 9.74679
+Bin 32 LowEdge -0.359039 Content 95 Error 9.74679
+Bin 33 LowEdge -0.269279 Content 97.75 Error 9.88686
+Bin 34 LowEdge -0.17952 Content 105 Error 10.247
+Bin 35 LowEdge -0.0897598 Content 111.25 Error 10.5475
+Bin 36 LowEdge 0 Content 113 Error 10.6301
+Bin 37 LowEdge 0.0897598 Content 113.25 Error 10.6419
+Bin 38 LowEdge 0.17952 Content 113.75 Error 10.6654
+Bin 39 LowEdge 0.269279 Content 114 Error 10.6771
+Bin 40 LowEdge 0.359039 Content 117 Error 10.8167
+Bin 41 LowEdge 0.448799 Content 123 Error 11.0905
+Bin 42 LowEdge 0.538559 Content 126 Error 11.225
+Bin 43 LowEdge 0.628318 Content 126 Error 11.225
+Bin 44 LowEdge 0.718078 Content 131.25 Error 11.4564
+Bin 45 LowEdge 0.807838 Content 146.5 Error 12.1037
+Bin 46 LowEdge 0.897598 Content 161.25 Error 12.6984
+Bin 47 LowEdge 0.987357 Content 166 Error 12.8841
+Bin 48 LowEdge 1.07712 Content 166 Error 12.8841
+Bin 49 LowEdge 1.16688 Content 166 Error 12.8841
+Bin 50 LowEdge 1.25664 Content 166.938 Error 12.9204
+Bin 51 LowEdge 1.3464 Content 168.812 Error 12.9928
+Bin 52 LowEdge 1.43616 Content 169.75 Error 13.0288
+Bin 53 LowEdge 1.52592 Content 169.75 Error 13.0288
+Bin 54 LowEdge 1.61568 Content 164.438 Error 12.8233
+Bin 55 LowEdge 1.70544 Content 150.812 Error 12.2806
+Bin 56 LowEdge 1.7952 Content 136.25 Error 11.6726
+Bin 57 LowEdge 1.88496 Content 126.75 Error 11.2583
+Bin 58 LowEdge 1.97471 Content 123.438 Error 11.1102
+Bin 59 LowEdge 2.06447 Content 123.312 Error 11.1046
+Bin 60 LowEdge 2.15423 Content 124.562 Error 11.1608
+Bin 61 LowEdge 2.24399 Content 127.188 Error 11.2777
+Bin 62 LowEdge 2.33375 Content 129.812 Error 11.3935
+Bin 63 LowEdge 2.42351 Content 133.094 Error 11.5366
+Bin 64 LowEdge 2.51327 Content 135.469 Error 11.6391
+Bin 65 LowEdge 2.60303 Content 124.469 Error 11.1566
+Bin 66 LowEdge 2.69279 Content 100.406 Error 10.0203
+Bin 67 LowEdge 2.78255 Content 83.5625 Error 9.14125
+Bin 68 LowEdge 2.87231 Content 75.9375 Error 8.71421
+Bin 69 LowEdge 2.96207 Content 70.25 Error 8.38153
+Bin 70 LowEdge 3.05183 Content 65 Error 8.06226
+Bin 71 LowEdge 3.14159 Content 0 Error 0
+Central_Value
+Vector size: 20
+0 1
+1 1
+2 1
+3 1
+4 1
+5 1
+6 1
+7 1
+8 0
+9 0
+10 0.307
+11 0.546
+12 0.022
+13 7.53e-05
+14 0.002536
+15 -1.601
+16 295
+17 2.6
+18 0.5
+19 15
+Means_HPD
+Vector size: 20
+0 0.987097
+1 0.976793
+2 0.842342
+3 0.945998
+4 0.991321
+5 1.08485
+6 0.69205
+7 1.97537
+8 0.00290529
+9 -0.00248594
+10 0.311962
+11 0.503033
+12 0.0390689
+13 7.76533e-05
+14 -0.00260143
+15 1.48104
+16 295
+17 2.6
+18 0.5
+19 15
+Errors_HPD
+Vector size: 20
+0 0.0103641
+1 0.0362467
+2 0.0601522
+3 0.0494921
+4 0.0530834
+5 0.150758
+6 0.198489
+7 0.60948
+8 0.000707045
+9 0.000845834
+10 0.00881676
+11 0.0224392
+12 0.0106659
+13 5.72707e-07
+14 0.000112746
+15 2.37863
+16 1
+17 0.01
+18 0.001
+19 25
+Errors_HPD_Positive
+Vector size: 20
+0 0.0103641
+1 0.0337469
+2 0.077975
+3 0.0494921
+4 0.0604052
+5 0.0774165
+6 0.300569
+7 0.0243792
+8 0.000632619
+9 0.000372167
+10 0.00452752
+11 0.0236522
+12 0.000426636
+13 5.12422e-07
+14 0.000112746
+15 1.03224
+16 1
+17 0.01
+18 0.001
+19 25
+Errors_HPD_Negative
+Vector size: 20
+0 0.0103641
+1 0.0362467
+2 0.015595
+3 0.0384938
+4 0.023796
+5 0.191504
+6 0.107751
+7 0.60948
+8 0.000707045
+9 0.0009135
+10 0.0111997
+11 0.0188004
+12 0.0106659
+13 5.72707e-07
+14 3.75819e-05
+15 2.82743
+16 1
+17 0.01
+18 0.001
+19 25
+Matrix dimensions: 20 x 20
+0 0 9.40165e-05
+0 1 0.000118083
+0 2 -3.9686e-06
+0 3 0.000113066
+0 4 8.19186e-05
+0 5 0.000178155
+0 6 0.000156214
+0 7 -0.000380914
+0 8 2.63608e-06
+0 9 -2.03856e-06
+0 10 1.0419e-05
+0 11 3.99517e-06
+0 12 -6.666e-06
+0 13 2.13523e-09
+0 14 -1.13188e-06
+0 15 0.00124786
+0 16 -1.13687e-13
+0 17 0
+0 18 -1.11022e-16
+0 19 -1.77636e-15
+1 0 0.000118083
+1 1 0.000898298
+1 2 1.96487e-05
+1 3 0.000430358
+1 4 0.000251166
+1 5 0.000139857
+1 6 0.000343781
+1 7 -0.00357932
+1 8 3.54435e-06
+1 9 -3.44329e-06
+1 10 8.17921e-06
+1 11 3.17674e-05
+1 12 -6.2638e-05
+1 13 2.87093e-09
+1 14 -1.10564e-06
+1 15 0.000217765
+1 16 -1.13687e-13
+1 17 -2.22045e-15
+1 18 -2.22045e-16
+1 19 -1.95399e-14
+2 0 -3.9686e-06
+2 1 1.96487e-05
+2 2 0.00321188
+2 3 -0.000281303
+2 4 -0.000249473
+2 5 0.000195621
+2 6 0.00467448
+2 7 -0.00281214
+2 8 -4.61806e-06
+2 9 4.54432e-06
+2 10 1.14405e-05
+2 11 4.71076e-06
+2 12 -4.92125e-05
+2 13 -3.74063e-09
+2 14 -1.06221e-05
+2 15 0.0113392
+2 16 -4.54747e-13
+2 17 -6.66134e-15
+2 18 -2.22045e-16
+2 19 -1.42109e-14
+3 0 0.000113066
+3 1 0.000430358
+3 2 -0.000281303
+3 3 0.00181567
+3 4 0.0010066
+3 5 -0.00100892
+3 6 0.000735511
+3 7 -0.0046498
+3 8 7.27081e-06
+3 9 -4.31752e-06
+3 10 -5.90041e-05
+3 11 -1.06772e-05
+3 12 -8.13715e-05
+3 13 5.88935e-09
+3 14 -1.27229e-05
+3 15 0.0047755
+3 16 2.84217e-13
+3 17 3.10862e-15
+3 18 -2.22045e-16
+3 19 1.24345e-14
+4 0 8.19186e-05
+4 1 0.000251166
+4 2 -0.000249473
+4 3 0.0010066
+4 4 0.00164576
+4 5 -0.00193316
+4 6 0.00156448
+4 7 -0.00429089
+4 8 8.50476e-06
+4 9 -5.39972e-06
+4 10 -0.000113056
+4 11 -6.03142e-06
+4 12 -7.50906e-05
+4 13 6.88886e-09
+4 14 -1.05664e-06
+4 15 0.00253506
+4 16 0
+4 17 -5.32907e-15
+4 18 -3.33067e-16
+4 19 -1.24345e-14
+5 0 0.000178155
+5 1 0.000139857
+5 2 0.000195621
+5 3 -0.00100892
+5 4 -0.00193316
+5 5 0.017134
+5 6 -0.00740428
+5 7 0.0262788
+5 8 -2.53607e-06
+5 9 3.94055e-06
+5 10 0.00100436
+5 11 -4.82879e-05
+5 12 0.00045988
+5 13 -2.05422e-09
+5 14 -1.02507e-05
+5 15 -0.0257388
+5 16 5.11591e-13
+5 17 -8.88178e-16
+5 18 -1.11022e-16
+5 19 -8.88178e-15
+6 0 0.000156214
+6 1 0.000343781
+6 2 0.00467448
+6 3 0.000735511
+6 4 0.00156448
+6 5 -0.00740428
+6 6 0.033618
+6 7 -0.02032
+6 8 1.91764e-05
+6 9 -1.87448e-05
+6 10 -0.000433022
+6 11 4.33863e-05
+6 12 -0.000355599
+6 13 1.55328e-08
+6 14 -2.36341e-05
+6 15 -0.00382729
+6 16 -2.27374e-13
+6 17 -1.33227e-15
+6 18 -8.32667e-16
+6 19 -2.13163e-14
+7 0 -0.000380914
+7 1 -0.00357932
+7 2 -0.00281214
+7 3 -0.0046498
+7 4 -0.00429089
+7 5 0.0262788
+7 6 -0.02032
+7 7 0.0795281
+7 8 -2.24163e-05
+7 9 1.84251e-05
+7 10 0.00153686
+7 11 -0.000415068
+7 12 0.00139116
+7 13 -1.81572e-08
+7 14 5.21615e-06
+7 15 -0.0381983
+7 16 -5.68434e-14
+7 17 2.66454e-15
+7 18 0
+7 19 7.10543e-15
+8 0 2.63608e-06
+8 1 3.54435e-06
+8 2 -4.61806e-06
+8 3 7.27081e-06
+8 4 8.50476e-06
+8 5 -2.53607e-06
+8 6 1.91764e-05
+8 7 -2.24163e-05
+8 8 4.09024e-07
+8 9 -3.01957e-07
+8 10 -1.48316e-07
+8 11 -3.55624e-07
+8 12 -3.92286e-07
+8 13 3.32873e-10
+8 14 -1.89588e-07
+8 15 9.07758e-05
+8 16 -7.77156e-16
+8 17 -1.64799e-17
+8 18 -2.1684e-18
+8 19 -6.93889e-17
+9 0 -2.03856e-06
+9 1 -3.44329e-06
+9 2 4.54432e-06
+9 3 -4.31752e-06
+9 4 -5.39972e-06
+9 5 3.94055e-06
+9 6 -1.87448e-05
+9 7 1.84251e-05
+9 8 -3.01957e-07
+9 9 3.22632e-07
+9 10 2.30454e-07
+9 11 2.03966e-07
+9 12 3.22439e-07
+9 13 -2.44585e-10
+9 14 1.42574e-07
+9 15 -7.27943e-05
+9 16 1.11022e-15
+9 17 6.93889e-18
+9 18 2.1684e-19
+9 19 3.46945e-17
+10 0 1.0419e-05
+10 1 8.17921e-06
+10 2 1.14405e-05
+10 3 -5.90041e-05
+10 4 -0.000113056
+10 5 0.00100436
+10 6 -0.000433022
+10 7 0.00153686
+10 8 -1.48316e-07
+10 9 2.30454e-07
+10 10 5.86022e-05
+10 11 -2.82401e-06
+10 12 2.6895e-05
+10 13 -1.20136e-10
+10 14 -5.99489e-07
+10 15 -0.00150527
+10 16 1.13687e-13
+10 17 0
+10 18 -2.77556e-17
+10 19 -1.77636e-15
+11 0 3.99517e-06
+11 1 3.17674e-05
+11 2 4.71076e-06
+11 3 -1.06772e-05
+11 4 -6.03142e-06
+11 5 -4.82879e-05
+11 6 4.33863e-05
+11 7 -0.000415068
+11 8 -3.55624e-07
+11 9 2.03966e-07
+11 10 -2.82401e-06
+11 11 0.000373963
+11 12 -7.2637e-06
+11 13 -2.88055e-10
+11 14 -5.27725e-07
+11 15 -0.000267438
+11 16 -1.7053e-13
+11 17 0
+11 18 -5.55112e-17
+11 19 -1.77636e-15
+12 0 -6.666e-06
+12 1 -6.2638e-05
+12 2 -4.92125e-05
+12 3 -8.13715e-05
+12 4 -7.50906e-05
+12 5 0.00045988
+12 6 -0.000355599
+12 7 0.00139116
+12 8 -3.92286e-07
+12 9 3.22439e-07
+12 10 2.6895e-05
+12 11 -7.2637e-06
+12 12 2.43555e-05
+12 13 -3.17751e-10
+12 14 9.12827e-08
+12 15 -0.00066847
+12 16 3.55271e-15
+12 17 6.93889e-17
+12 18 2.42861e-17
+12 19 1.66533e-16
+13 0 2.13523e-09
+13 1 2.87093e-09
+13 2 -3.74063e-09
+13 3 5.88935e-09
+13 4 6.88886e-09
+13 5 -2.05422e-09
+13 6 1.55328e-08
+13 7 -1.81572e-08
+13 8 3.32873e-10
+13 9 -2.44585e-10
+13 10 -1.20136e-10
+13 11 -2.88055e-10
+13 12 -3.17751e-10
+13 13 2.6836e-13
+13 14 -1.53566e-10
+13 15 7.35284e-08
+13 16 -6.93889e-18
+13 17 -1.6263e-19
+13 18 -2.71051e-20
+13 19 0
+14 0 -1.13188e-06
+14 1 -1.10564e-06
+14 2 -1.06221e-05
+14 3 -1.27229e-05
+14 4 -1.05664e-06
+14 5 -1.02507e-05
+14 6 -2.36341e-05
+14 7 5.21615e-06
+14 8 -1.89588e-07
+14 9 1.42574e-07
+14 10 -5.99489e-07
+14 11 -5.27725e-07
+14 12 9.12827e-08
+14 13 -1.53566e-10
+14 14 1.59976e-06
+14 15 -3.69713e-05
+14 16 1.11022e-16
+14 17 0
+14 18 -2.1684e-19
+14 19 -6.93889e-18
+15 0 0.00124786
+15 1 0.000217765
+15 2 0.0113392
+15 3 0.0047755
+15 4 0.00253506
+15 5 -0.0257388
+15 6 -0.00382729
+15 7 -0.0381983
+15 8 9.07758e-05
+15 9 -7.27943e-05
+15 10 -0.00150527
+15 11 -0.000267438
+15 12 -0.00066847
+15 13 7.35284e-08
+15 14 -3.69713e-05
+15 15 2.92945
+15 16 -1.63425e-13
+15 17 -7.77156e-16
+15 18 1.52656e-16
+15 19 -8.43769e-15
+16 0 -1.13687e-13
+16 1 -1.13687e-13
+16 2 -4.54747e-13
+16 3 2.84217e-13
+16 4 0
+16 5 5.11591e-13
+16 6 -2.27374e-13
+16 7 -5.68434e-14
+16 8 -7.77156e-16
+16 9 1.11022e-15
+16 10 1.13687e-13
+16 11 -1.7053e-13
+16 12 3.55271e-15
+16 13 -6.93889e-18
+16 14 1.11022e-16
+16 15 -1.63425e-13
+16 16 0
+16 17 0
+16 18 0
+16 19 0
+17 0 0
+17 1 -2.22045e-15
+17 2 -6.66134e-15
+17 3 3.10862e-15
+17 4 -5.32907e-15
+17 5 -8.88178e-16
+17 6 -1.33227e-15
+17 7 2.66454e-15
+17 8 -1.64799e-17
+17 9 6.93889e-18
+17 10 0
+17 11 0
+17 12 6.93889e-17
+17 13 -1.6263e-19
+17 14 0
+17 15 -7.77156e-16
+17 16 0
+17 17 9.31699e-13
+17 18 0
+17 19 0
+18 0 -1.11022e-16
+18 1 -2.22045e-16
+18 2 -2.22045e-16
+18 3 -2.22045e-16
+18 4 -3.33067e-16
+18 5 -1.11022e-16
+18 6 -8.32667e-16
+18 7 0
+18 8 -2.1684e-18
+18 9 2.1684e-19
+18 10 -2.77556e-17
+18 11 -5.55112e-17
+18 12 2.42861e-17
+18 13 -2.71051e-20
+18 14 -2.1684e-19
+18 15 1.52656e-16
+18 16 0
+18 17 0
+18 18 0
+18 19 0
+19 0 -1.77636e-15
+19 1 -1.95399e-14
+19 2 -1.42109e-14
+19 3 1.24345e-14
+19 4 -1.24345e-14
+19 5 -8.88178e-15
+19 6 -2.13163e-14
+19 7 7.10543e-15
+19 8 -6.93889e-17
+19 9 3.46945e-17
+19 10 -1.77636e-15
+19 11 -1.77636e-15
+19 12 1.66533e-16
+19 13 0
+19 14 -6.93889e-18
+19 15 -8.43769e-15
+19 16 0
+19 17 0
+19 18 0
+19 19 0

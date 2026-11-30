@@ -159,10 +159,11 @@ run_multicanoical_validations() {
 }
 
 run_CLI_validations() {
-  mach3 tutorial TutorialConfigs/FitterConfig.yaml --MCMCSteps 10000
-  mach3 process ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml Test.root --corr --MakeCredibleIntervals
-  mach3 diagnostics mcmc ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml Test.root 
-  mach3 penaltyterm ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml Test.root 
+  mach3 tutorial TutorialConfigs/FitterConfig.yaml --MCMCSteps 10000 -o General:OutputFile:FriendlyMCMC.root -o General:Seed:10
+  mach3 process ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root --corr --MakeCredibleIntervals
+  mach3 diagnostics mcmc ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root
+  mach3 penaltyterm ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root
+  ${MaCh3Tutorial_ROOT}/CIValidations/MCMCProcessorValidations
 }
 
 

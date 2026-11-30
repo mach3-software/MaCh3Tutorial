@@ -14,6 +14,7 @@ foreach(app
     PredictiveValidations
     BinningValidations
     MultiCanonicalValidations
+    MCMCProcessorValidations
     )
 
     add_executable(${app} ${app}.cpp)
