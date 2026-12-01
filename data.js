@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796147493301,
+  "lastUpdate": 1796149977664,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -38657,6 +38657,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 323.899,
             "range": "± 38.1809",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "daec7462e2c00a8d5a33460c4ea9442ca3122276",
+          "message": "Merge pull request #1121 from mach3-software/cli-replace-plottermanager\n\nfeat: Avoid PlottingManager re-parsing command line options",
+          "timestamp": "2026-12-01T19:26:10+01:00",
+          "tree_id": "df4a8d7c894d58846b15a9c55226588ccd5a17a0",
+          "url": "https://github.com/mach3-software/MaCh3/commit/daec7462e2c00a8d5a33460c4ea9442ca3122276"
+        },
+        "date": 1796149977234,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 2.66523,
+            "range": "± 149.981",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 2.58391,
+            "range": "± 125.898",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 286.44,
+            "range": "± 7.68514",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 243.43,
+            "range": "± 42.6134",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
