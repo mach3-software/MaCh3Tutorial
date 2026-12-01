@@ -1,5 +1,6 @@
 #!/bin/bash
 #set -x  # Enable command tracing
+export OMP_NUM_THREADS=4 # Enforce 4 threads as this is what github runners uses
 
 # Check if no arguments are provided
 if [ "$#" -eq 0 ]; then

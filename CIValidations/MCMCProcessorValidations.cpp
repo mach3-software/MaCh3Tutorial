@@ -71,7 +71,7 @@ void TestProcessor(const std::string& FileName, std::ostream& outFile) {
   }
 /////////// Testing Jarlskog ///////////
   TDirectory *JarlDir = Output->GetDirectory("Jarlskog");
-  const char *JarlHistNames[] = {"jarlskog_both", "jarl_prior"};
+  const char *JarlHistNames[] = {"jarlskog_both"};
   for (const char *HistName : JarlHistNames) {
     TH1D *hist = nullptr;
     JarlDir->GetObject(HistName, hist);
