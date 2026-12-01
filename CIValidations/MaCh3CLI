@@ -27,7 +27,7 @@ show_help() {
   echo -e "\t  --NuMCMCToolsValidations    : Checking if interface to NuMCMC Tools works"
   echo -e "\t  --NuDockValidations         : Checking if interface to NuDock works"
   echo -e "\t  --MultiCanonicalValidations : Checking if Multi Canonical works"
-  echo -e "\t  --CLIValidations            : Start testing new unified CLI"
+  echo -e "\t  --ProcessorValidations      : Start testing MCMC Processor"
   echo -e "\t  --all                       : Run all checks"
 }
 
@@ -158,7 +158,7 @@ run_multicanoical_validations() {
   ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml umbrella_output_reweighted_PDG_2023_1D.root
 }
 
-run_CLI_validations() {
+run_processor_validations() {
   mach3 tutorial TutorialConfigs/FitterConfig.yaml --MCMCSteps 10000 -o General:OutputFile:FriendlyMCMC.root -o General:Seed:10
   mach3 process ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root --corr --MakeCredibleIntervals
   mach3 diagnostics mcmc ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root
@@ -189,8 +189,8 @@ while [[ $# -gt 0 ]]; do
     --NuDockValidations)
       RUN_NU_DOCK=true
       ;;
-    --CLIValidations)
-      RUN_CLI=true
+    --ProcessorValidations)
+      RUN_PROCESSOR=true
       ;;
     --MultiCanonicalValidations)
       RUN_MULTI_CANONICAL=true
@@ -219,7 +219,7 @@ if [ "$RUN_ALL" = true ]; then
   run_covariance_validations
   run_nu_mcmc_tools_validations
   run_nudock_validations
-  run_CLI_validations
+  run_processor_validations
   run_multicanoical_validations
 else
   [ "$RUN_REWEIGHT" = true ]        && run_reweight_validations
@@ -228,7 +228,7 @@ else
   [ "$RUN_NU_MCMC" = true ]         && run_nu_mcmc_tools_validations
   [ "$RUN_NU_DOCK" = true ]         && run_nudock_validations
   [ "$RUN_MULTI_CANONICAL" = true ] && run_multicanoical_validations
-  [ "$RUN_CLI" = true ]             && run_CLI_validations
+  [ "$RUN_PROCESSOR" = true ]       && run_processor_validations
 fi
 
 echo "Validation process completed!"
