@@ -64,6 +64,10 @@
 
 ## MCMCProcessorValidations
 * Checks posteriors and errors
+* Checks posteriors correlations
+* Checks default vs 1d reweighted
+* Checks Jarlskog
+* Checks Unitarity Triangles
 
 ## UnitTests
 

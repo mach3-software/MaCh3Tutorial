@@ -1,5 +1,6 @@
 #!/bin/bash
 #set -x  # Enable command tracing
+export OMP_NUM_THREADS=4 # Enforce 4 threads as this is what github runners uses
 
 # Check if no arguments are provided
 if [ "$#" -eq 0 ]; then
@@ -161,6 +162,10 @@ run_multicanoical_validations() {
 run_processor_validations() {
   mach3 tutorial TutorialConfigs/FitterConfig.yaml --MCMCSteps 10000 -o General:OutputFile:FriendlyMCMC.root -o General:Seed:10
   mach3 process ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root --corr --MakeCredibleIntervals
+
+  mach3 reweight ${MaCh3Tutorial_ROOT}/TutorialConfigs/ReweightingConfigs/PDG_2023_1D.yaml FriendlyMCMC.root
+  mach3 process ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC_reweighted_PDG_2023_1D.root --corr
+
   mach3 diagnostics mcmc ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root
   mach3 penaltyterm ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root
   ${MaCh3Tutorial_ROOT}/CIValidations/MCMCProcessorValidations
