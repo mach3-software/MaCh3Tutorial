@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796149977664,
+  "lastUpdate": 1796223519856,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -38709,6 +38709,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 243.43,
             "range": "± 42.6134",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "92931431+DomLangridge@users.noreply.github.com",
+            "name": "Dom Langridge",
+            "username": "DomLangridge"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "59781a14ce2af0a7d65f29f6af9d78ace0a0e189",
+          "message": "Merge pull request #1129 from mach3-software/feature/sigvar_unscaled_integral\n\ntidy: remove scaling of integrals for 1D sigma variation plots",
+          "timestamp": "2026-12-02T14:50:16Z",
+          "tree_id": "cc71e8a9f436345632a2f419c052accb9d31bb5d",
+          "url": "https://github.com/mach3-software/MaCh3/commit/59781a14ce2af0a7d65f29f6af9d78ace0a0e189"
+        },
+        "date": 1796223519293,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 3.22092,
+            "range": "± 95.8714",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 3.2099,
+            "range": "± 227.734",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 382.506,
+            "range": "± 15.2662",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 316.058,
+            "range": "± 31.5984",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
