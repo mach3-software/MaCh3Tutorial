@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796375666288,
+  "lastUpdate": 1796375803775,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39021,6 +39021,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 238.944,
             "range": "± 27.6254",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0026a4ba5d9c42b735eca271c680cd219a27edf1",
+          "message": "Merge pull request #1130 from mach3-software/KSkwarczynski/clarification\n\ntidy: Use GetParProp in fucntional params",
+          "timestamp": "2026-12-04T10:10:45+01:00",
+          "tree_id": "764fae61a28e9f40e7a62397343ba8bf0d1f5d0a",
+          "url": "https://github.com/mach3-software/MaCh3/commit/0026a4ba5d9c42b735eca271c680cd219a27edf1"
+        },
+        "date": 1796375803345,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 2.03382,
+            "range": "± 91.8186",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 1.96269,
+            "range": "± 55.3443",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 262.015,
+            "range": "± 4.29006",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 204.49,
+            "range": "± 36.7107",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
