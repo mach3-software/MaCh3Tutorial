@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796375570796,
+  "lastUpdate": 1796375666288,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -38969,6 +38969,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 317.568,
             "range": "± 44.2863",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ab79aad8f6401a24a3e09c9156b90e01a08d01c0",
+          "message": "Merge pull request #1127 from mach3-software/kskwarczynski/bugfix/binfinding\n\nbugfix: Correclty set upper upper bin",
+          "timestamp": "2026-12-04T10:07:38+01:00",
+          "tree_id": "20e818b901b80cf0fcc9685128852dba9c706d8d",
+          "url": "https://github.com/mach3-software/MaCh3/commit/ab79aad8f6401a24a3e09c9156b90e01a08d01c0"
+        },
+        "date": 1796375665969,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 2.68336,
+            "range": "± 101.545",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 2.61029,
+            "range": "± 115.945",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 289.498,
+            "range": "± 8.29855",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 238.944,
+            "range": "± 27.6254",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
