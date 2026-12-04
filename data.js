@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796372681443,
+  "lastUpdate": 1796375537554,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -38865,6 +38865,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 322.261,
             "range": "± 39.3708",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0681cbc7d8ab0fd38c98783ca97657baa1c29f87",
+          "message": "Merge pull request #1126 from mach3-software/kskwarczynski/tidy/w2\n\nfeat: Do not allocate full lenght if we don't update W2",
+          "timestamp": "2026-12-04T10:05:50+01:00",
+          "tree_id": "d188fac186c17dea5e33268d007d132ac2513b89",
+          "url": "https://github.com/mach3-software/MaCh3/commit/0681cbc7d8ab0fd38c98783ca97657baa1c29f87"
+        },
+        "date": 1796375537311,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 2.79714,
+            "range": "± 99.8932",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 2.67314,
+            "range": "± 103.725",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 284.947,
+            "range": "± 5.20356",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 238.485,
+            "range": "± 27.7247",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
