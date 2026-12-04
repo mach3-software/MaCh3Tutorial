@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796375803775,
+  "lastUpdate": 1796375865433,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39073,6 +39073,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 204.49,
             "range": "± 36.7107",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b5c39eb41bdd95ea8c3bca284105f98b98431427",
+          "message": "Merge pull request #1123 from mach3-software/kskwarczynski/feat/postfit\n\nfeat: Bit faster MakePostfit",
+          "timestamp": "2026-12-04T10:09:59+01:00",
+          "tree_id": "a251d80936cb1b6d55c38f06352fed3e3607b8b8",
+          "url": "https://github.com/mach3-software/MaCh3/commit/b5c39eb41bdd95ea8c3bca284105f98b98431427"
+        },
+        "date": 1796375865044,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 5.45533,
+            "range": "± 7.39958",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 3.31177,
+            "range": "± 73.2038",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 349.56,
+            "range": "± 6.74573",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 310.217,
+            "range": "± 35.2051",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
