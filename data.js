@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796377089759,
+  "lastUpdate": 1796636805702,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39229,6 +39229,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 260.66,
             "range": "± 20.769",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4eefc2e5474203a5c4358dc3637b12a01e01c635",
+          "message": "Merge pull request #1134 from mach3-software/kskarczynksi/bugfix/bloodygit\n\nbugfix: Bloody git chaining policy...",
+          "timestamp": "2026-12-07T10:38:41+01:00",
+          "tree_id": "e0f25d10fc6d0e758317e0bc604d73e22d2760ff",
+          "url": "https://github.com/mach3-software/MaCh3/commit/4eefc2e5474203a5c4358dc3637b12a01e01c635"
+        },
+        "date": 1796636805229,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 3.42757,
+            "range": "± 235.78",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 3.43386,
+            "range": "± 159.789",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 389.227,
+            "range": "± 15.6704",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 322.332,
+            "range": "± 58.6783",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
