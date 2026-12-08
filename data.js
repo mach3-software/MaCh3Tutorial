@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796734229246,
+  "lastUpdate": 1796736612651,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39385,6 +39385,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 323.028,
             "range": "± 53.8542",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c8987de29c13ec3ca52f7d97015560c038952b5b",
+          "message": "Fix anohter bot",
+          "timestamp": "2026-12-08T14:22:19+01:00",
+          "tree_id": "635067273ef87074d3cf32d8d91b385c48a9eb66",
+          "url": "https://github.com/mach3-software/MaCh3/commit/c8987de29c13ec3ca52f7d97015560c038952b5b"
+        },
+        "date": 1796736611987,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 3.37648,
+            "range": "± 1.12058",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 3.20838,
+            "range": "± 53.3193",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 377.313,
+            "range": "± 4.72964",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 305.697,
+            "range": "± 11.2744",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
