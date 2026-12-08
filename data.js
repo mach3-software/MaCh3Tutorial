@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796734040271,
+  "lastUpdate": 1796734229246,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39333,6 +39333,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 260.416,
             "range": "± 26.8222",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f4b75fcbf569a525099a1d999ab61753a06d8a3c",
+          "message": "Merge pull request #1136 from mach3-software/bump_nuosc\n\nfeat: Bump NuOscillator to v2.2.1",
+          "timestamp": "2026-12-08T13:42:16+01:00",
+          "tree_id": "d1e4a184a5ad9d121d6e2d23b64e83e3c9c6bef9",
+          "url": "https://github.com/mach3-software/MaCh3/commit/f4b75fcbf569a525099a1d999ab61753a06d8a3c"
+        },
+        "date": 1796734228729,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 3.93128,
+            "range": "± 1.27122",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 4.04316,
+            "range": "± 1.87768",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 387.019,
+            "range": "± 14.3266",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 323.028,
+            "range": "± 53.8542",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
