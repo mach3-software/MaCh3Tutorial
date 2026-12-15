@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796736633407,
+  "lastUpdate": 1797353861030,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39489,6 +39489,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 239.341,
             "range": "± 33.1917",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "d.riley.1@research.gla.ac.uk",
+            "name": "daveriley",
+            "username": "DavidRiley12345"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5e302c206fecc4f4df42f8b688dcf55fa4be62e2",
+          "message": "Merge pull request #1143 from mach3-software/feature-solver-memory\n\nFeat: Umbrella solver memory + optimisation",
+          "timestamp": "2026-12-15T16:51:35Z",
+          "tree_id": "1e35dbe25a138d68089be08419b3cbea342c0bb8",
+          "url": "https://github.com/mach3-software/MaCh3/commit/5e302c206fecc4f4df42f8b688dcf55fa4be62e2"
+        },
+        "date": 1797353860443,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 2.03785,
+            "range": "± 109.686",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 1.96754,
+            "range": "± 105.782",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 260.894,
+            "range": "± 5.40456",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 350.89,
+            "range": "± 1.06915",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
