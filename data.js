@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797518727685,
+  "lastUpdate": 1797521137233,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39853,6 +39853,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 303.984,
             "range": "± 27.9756",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d500a49bbc97e1f7dcf7f7abf53d9cb0e0a08ea0",
+          "message": "Merge pull request #1142 from mach3-software/kskwarczynski/feat/spdlogdump\n\nfeat: Ability to dump spdlog into text file",
+          "timestamp": "2026-12-17T16:17:52+01:00",
+          "tree_id": "2519834878f649d02b5b1303b95117249d3ec989",
+          "url": "https://github.com/mach3-software/MaCh3/commit/d500a49bbc97e1f7dcf7f7abf53d9cb0e0a08ea0"
+        },
+        "date": 1797521136849,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 3.52551,
+            "range": "± 343.742",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 3.32678,
+            "range": "± 291.404",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 349.889,
+            "range": "± 7.54317",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 307.536,
+            "range": "± 46.4702",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
