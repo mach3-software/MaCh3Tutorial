@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797363689890,
+  "lastUpdate": 1797505466462,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39593,6 +39593,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 316.929,
             "range": "± 50.8763",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4f3ad5266741275cf08a2c7995e44a5ba37a6447",
+          "message": "Merge pull request #1133 from mach3-software/kskwarczynski/feat/compactTSpline3\n\nfeat: flat Par in TSpline3_red",
+          "timestamp": "2026-12-17T11:58:42+01:00",
+          "tree_id": "6a514e6f59d6d9f9bdbe4e67b6fbfa0b39f60245",
+          "url": "https://github.com/mach3-software/MaCh3/commit/4f3ad5266741275cf08a2c7995e44a5ba37a6447"
+        },
+        "date": 1797505466163,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 2.56314,
+            "range": "± 2.23683",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 2.29678,
+            "range": "± 153.976",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 213.882,
+            "range": "± 5.10912",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 175.622,
+            "range": "± 26.7384",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
