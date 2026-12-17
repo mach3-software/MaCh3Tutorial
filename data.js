@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797505548113,
+  "lastUpdate": 1797507843367,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39697,6 +39697,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 324.536,
             "range": "± 55.3751",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f8487619b5c35aec4217dd6c1751cf5d38d73608",
+          "message": "Merge pull request #1141 from mach3-software/KSkwarczynski/feat/bump\n\nfeat: Update pybind11 to v3.1.0",
+          "timestamp": "2026-12-17T12:37:58+01:00",
+          "tree_id": "462fb35224dc914e348e79560ff5bb4ea26957a9",
+          "url": "https://github.com/mach3-software/MaCh3/commit/f8487619b5c35aec4217dd6c1751cf5d38d73608"
+        },
+        "date": 1797507843153,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 1.95617,
+            "range": "± 135.705",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 1.89493,
+            "range": "± 133.436",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 277.87,
+            "range": "± 10.2841",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 199.18,
+            "range": "± 24.5751",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
