@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797521137233,
+  "lastUpdate": 1797526783440,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -39905,6 +39905,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 307.536,
             "range": "± 46.4702",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "deb823d1b6ea8b447021ceb2f0aa2413ffb61e7c",
+          "message": "Merge pull request #1144 from mach3-software/kskwarczynski/bugfix/setrange\n\nbugfix: Make fancy range setter work better",
+          "timestamp": "2026-12-17T17:52:58+01:00",
+          "tree_id": "6eb3cf090db624bba87c6821aef7f649167a3050",
+          "url": "https://github.com/mach3-software/MaCh3/commit/deb823d1b6ea8b447021ceb2f0aa2413ffb61e7c"
+        },
+        "date": 1797526782724,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 2.67637,
+            "range": "± 126.16",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 2.6308,
+            "range": "± 225.886",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 284.454,
+            "range": "± 4.99733",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 236.213,
+            "range": "± 27.3035",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
