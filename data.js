@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797695082070,
+  "lastUpdate": 1797695121727,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -40217,6 +40217,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 237.542,
             "range": "± 27.0431",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "3ec2ddc6b554df2e2f3ba0b51f06bf8d07c62131",
+          "message": "Merge pull request #1153 from mach3-software/bugfix/BenJarg_datahist_ownership\n\nbugfix: Fix ownership of DataHist to avoid dangling pointer",
+          "timestamp": "2026-12-19T16:37:37+01:00",
+          "tree_id": "98e382dc5a1d175a7b490423a5bd1f428c035840",
+          "url": "https://github.com/mach3-software/MaCh3/commit/3ec2ddc6b554df2e2f3ba0b51f06bf8d07c62131"
+        },
+        "date": 1797695121140,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 3.4796,
+            "range": "± 1.09401",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 3.37532,
+            "range": "± 807.354",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 449.997,
+            "range": "± 5.6732",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 351.072,
+            "range": "± 38.4245",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
