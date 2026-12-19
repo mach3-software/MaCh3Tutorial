@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797608256042,
+  "lastUpdate": 1797695082070,
   "repoUrl": "https://github.com/mach3-software/MaCh3",
   "entries": {
     "Benchmark": [
@@ -40165,6 +40165,58 @@ window.BENCHMARK_DATA = {
             "name": "ND Reweight",
             "value": 323.121,
             "range": "± 62.7972",
+            "unit": "us",
+            "extra": "100 samples\n1 iterations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "45295406+KSkwarczynski@users.noreply.github.com",
+            "name": "Kamil",
+            "username": "KSkwarczynski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6096716bab539bdb625153dad3315f18422fb098",
+          "message": "Merge pull request #1151 from mach3-software/kskwarczynski/tidy/proposal\n\ntidy: Move cirucalt to special proposal header and simialir with sample binning",
+          "timestamp": "2026-12-19T16:37:58+01:00",
+          "tree_id": "b214aa715bc6c130f0ffa0cc668fb33406654457",
+          "url": "https://github.com/mach3-software/MaCh3/commit/6096716bab539bdb625153dad3315f18422fb098"
+        },
+        "date": 1797695081845,
+        "tool": "catch2",
+        "benches": [
+          {
+            "name": "Beam Reweight",
+            "value": 2.86807,
+            "range": "± 106.081",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "Beam Reweight w/o Osc",
+            "value": 2.66053,
+            "range": "± 89.5966",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ATM Reweight",
+            "value": 290.294,
+            "range": "± 6.22484",
+            "unit": "ms",
+            "extra": "100 samples\n1 iterations"
+          },
+          {
+            "name": "ND Reweight",
+            "value": 237.542,
+            "range": "± 27.0431",
             "unit": "us",
             "extra": "100 samples\n1 iterations"
           }
