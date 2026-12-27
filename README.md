@@ -195,7 +195,7 @@ mach3 tutorial TutorialConfigs/FitterConfig.yaml --MCMCSteps 100000
 ### Processing MCMC Outputs
 Being able to visualise and analyse the output of the MCMC is standard procedure after a chain has finished. MaCh3 uses `mach3 process` (previously `ProcessMCMC`) to transform the raw output from the MCMC into smaller outputs that are more easily digested by downstream plotting macros. You can run it using
 ```bash
-mach3 process bin/TutorialDiagConfig.yaml Test.root
+mach3 process bin/TutorialDiagConfig.yaml --inputs default Test.root
 ```
 where `Test.root` is the output of running `mach3 tutorial` as described [here](#how-to-run-mcmc). You can find some quickly-generated plots in `Test_drawCorr.pdf`. One of plots you will encounter is:
 
@@ -354,7 +354,7 @@ Congratulations, you have successfully modified the MCMC! 🎉
 ### How to Compare Chains
 Now that you have two chains you can try comparing them using the following:
 ```bash
-mach3 process bin/TutorialDiagConfig.yaml Test.root Default_Chain Test_Modified.root Modified_Chain
+mach3 process bin/TutorialDiagConfig.yaml --inputs Default_Chain Test.root --inputs Modified_Chain Test_Modified.root
 ```
 This will produce a pdf with plots showing overlayed posteriors from both chains. Most should be similarly except modified parameter.
 
@@ -463,7 +463,7 @@ You can also easily change what variable the sample is binned in to get slightly
 ```
 You can run the MCMC again using this new configuration (after changing the output file name again!), and then compare all 3 chains using:
 ```bash
-mach3 process bin/TutorialDiagConfig.yaml Test.root Default_Chain Test_Modified.root Modified_Chain Test_Modified_Sample.root ModifiedSameple_Chain
+mach3 process bin/TutorialDiagConfig.yaml --inputs Default_Chain Test.root --inputs Modified_Chain Test_Modified.root -inputs ModifiedSameple_Chain Test_Modified_Sample.root
 ```
 
 <details>

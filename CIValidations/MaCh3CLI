@@ -47,7 +47,7 @@ run_reweight_validations() {
 
 run_fitter_validations() {
   ${MaCh3Tutorial_ROOT}/CIValidations/FitterValidations
-  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml MCMC_Test.root
+  ${MaCh3_ROOT}/bin/ProcessMCMC --inputs MCMC_Test.root ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml
   # Chain diagnostic
   ${MaCh3_ROOT}/bin/DiagMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml MCMC_Test.root
   ${MaCh3_ROOT}/bin/RHat 2 MCMC_Test.root MCMC_Test.root MCMC_Test.root MCMC_Test.root
@@ -68,11 +68,11 @@ run_fitter_validations() {
   ${MaCh3_ROOT}/bin/PlotSigmaVariation MCMC_Test.root ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml
   # Testing of Chain Smearing
   ${MaCh3_ROOT}/bin/SmearChain MCMC_Test.root ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml
-  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml MCMC_Test.root Default MCMC_Test_smeared.root Smeared
+  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml --inputs Default MCMC_Test.root --inputs Smeared MCMC_Test_smeared.root
   # Testing of ReweightMCMC
   ${MaCh3_ROOT}/bin/ReweightMCMC ${MaCh3Tutorial_ROOT}/TutorialConfigs/ReweightingConfigs/PDG_2023_1D.yaml MCMC_Test.root
-  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml MCMC_Test_reweighted_PDG_2023_1D.root
-  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml MCMC_Test.root Default MCMC_Test_reweighted_PDG_2023_1D.root Reweighted
+  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml --inputs reweighted MCMC_Test_reweighted_PDG_2023_1D.root
+  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml --inputs Default MCMC_Test.root --inputs Reweighted MCMC_Test_reweighted_PDG_2023_1D.root
   # Testing prior predictive
   ${MaCh3_ROOT}/bin/PredictiveTutorial TutorialConfigs/FitterConfig.yaml General:OutputFile:PriorPredictiveOutputTest.root Predictive:PriorPredictive:True
 }
@@ -149,14 +149,14 @@ run_multicanoical_validations() {
   ${MaCh3Tutorial_ROOT}/bin/UmbrellaSolver ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml
   ${MaCh3Tutorial_ROOT}/bin/UmbrellaPlotting ${MaCh3Tutorial_ROOT}/umbrella_output.root ${MaCh3Tutorial_ROOT}/outputs/plotting/
   # Basic MCMC processor test
-  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml ${MaCh3Tutorial_ROOT}/umbrella/umbrellafile0.root NoUmbrellaWeight ${MaCh3Tutorial_ROOT}/umbrella_output.root UmbrellaWeight
+  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml --inputs NoUmbrellaWeight ${MaCh3Tutorial_ROOT}/umbrella/umbrellafile0.root --inputs UmbrellaWeight ${MaCh3Tutorial_ROOT}/umbrella_output.root
 
   # Ensuring weights from solver are the same
   ${MaCh3Tutorial_ROOT}/CIValidations/MultiCanonicalValidations
 
   # Testing of ReweightMCMC
   ${MaCh3_ROOT}/bin/ReweightMCMC ${MaCh3Tutorial_ROOT}/TutorialConfigs/ReweightingConfigs/PDG_2023_1D.yaml ${MaCh3Tutorial_ROOT}/umbrella_output.root
-  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml umbrella_output_reweighted_PDG_2023_1D.root
+  ${MaCh3_ROOT}/bin/ProcessMCMC ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml --inputs UmbreallaReweighted umbrella_output_reweighted_PDG_2023_1D.root
 }
 
 run_processor_validations() {
