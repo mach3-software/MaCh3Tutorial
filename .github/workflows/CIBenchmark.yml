@@ -53,7 +53,7 @@ jobs:
             NSteps: 1000000
 
     container:
-      image: ghcr.io/mach3-software/mach3:alma9v1.3.0
+      image: ghcr.io/mach3-software/mach3:alma9latest
 
     steps:
       - name: Checkout repository

@@ -1,12 +1,13 @@
 #To run use:  docker build -t mach3 .
-# KS: Get glorious container from Luke which will work as a base
-FROM picker24/root_v6_26_10:alma9 AS mach3tutorial_build
+# KS: Get glorious container from Kamil which will work as a base
+ARG BASE_IMAGE=kamilskwarczynski/nukamil:alma9root64004
 
 # Add a label for the author
 LABEL maintainer="The MaCh3 Collaboration"
 LABEL website="https://mach3-software.github.io/MaCh3/"
-LABEL compiler="GNU 11.3.1"
-LABEL root_version="v6.26.10"
+LABEL compiler="GNU 11.5.0"
+LABEL root_version="v6.40.04"
+LABEL python_version="v3.12.16"
 LABEL org.opencontainers.image.description="Official MaCh3 Tutorial container"
 
 # Declare the build argument
