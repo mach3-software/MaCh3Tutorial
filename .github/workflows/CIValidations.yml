@@ -58,7 +58,7 @@ jobs:
             compilation_flags: -DMaCh3Tutorial_NUDOCK_ENABLED=ON
 
     container:
-      image: ghcr.io/mach3-software/mach3:alma9v1.3.0
+      image: ghcr.io/mach3-software/mach3:alma9latest
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
