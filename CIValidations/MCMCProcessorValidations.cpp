@@ -110,6 +110,7 @@ int main(int argc, char *argv[]) {
   std::ofstream outFile("NewProcessorOut.txt");
   TestProcessor("FriendlyMCMC_drawCorr.root", outFile);
   TestProcessor("FriendlyMCMC_reweighted_PDG_2023_1D_drawCorr.root", outFile);
+  TestProcessor("FriendlyMCMC_reweighted_Example_2D_drawCorr.root", outFile);
   outFile.close();
   bool TheSame = CompareTwoFiles(TutorialPath + "/CIValidations/TestOutputs/ProcessorOut.txt", "NewProcessorOut.txt");
 
