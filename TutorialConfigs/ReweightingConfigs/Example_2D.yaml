@@ -1,0 +1,10 @@
+# Combined theta13 and deltaCP constraint
+ReweightMCMC:
+  Weight:
+    ReweightName: "theta13-delm2_23"
+    ReweightDim: 2
+    ReweightVar: ["delm2_23","sin2th_13"] # must match TTree branch names, given in X,Y order of the TGraph2D
+    ReweightType: "TGraph2D"
+    ReweightPrior: 
+      file: "TutorialConfigs/ReweightingConfigs/2DConstraint.root"
+      graph_name: "Dummy_2DGraph"

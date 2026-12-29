@@ -166,6 +166,9 @@ run_processor_validations() {
   mach3 reweight ${MaCh3Tutorial_ROOT}/TutorialConfigs/ReweightingConfigs/PDG_2023_1D.yaml FriendlyMCMC.root
   mach3 process ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC_reweighted_PDG_2023_1D.root --corr
 
+  mach3 reweight ${MaCh3Tutorial_ROOT}/TutorialConfigs/ReweightingConfigs/Example_2D.yaml FriendlyMCMC.root
+  mach3 process ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC_reweighted_Example_2D.root --corr
+
   mach3 diagnostics mcmc ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root
   mach3 penaltyterm ${MaCh3Tutorial_ROOT}/bin/TutorialDiagConfig.yaml FriendlyMCMC.root
   ${MaCh3Tutorial_ROOT}/CIValidations/MCMCProcessorValidations
