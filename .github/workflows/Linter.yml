@@ -29,7 +29,7 @@ jobs:
           DISABLE_LINTERS: "CPP"  # Disable linting for other languages
 
       - name: Run ReviewDog with yamlint
-        uses: reviewdog/action-yamllint@020fba38ce9fed550c704d933aeeb7d6360f7d47  # v1.26.0
+        uses: reviewdog/action-yamllint@884438037f62a3a1f821cb725a50a08e1e1af9b0  # v1.26.4
         with:
           github_token: ${{ secrets.github_token }}
           reporter: github-pr-review # Change reporter.
